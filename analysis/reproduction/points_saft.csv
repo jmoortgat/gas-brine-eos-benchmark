@@ -1,0 +1,28 @@
+model,check,quantity,source,locator,basis,T_K,P_bar,m_salt,published,ours,dev,dev_kind
+ePC-SAFT,H20_CO2_crit_T,CO2 critical temperature [K],Held2020,"text, p. 5772",model values,310.227,80.69,0.0,310.227,310.2767989352089,0.0497989352089121,abs
+ePC-SAFT,H20_CO2_crit_P,CO2 critical pressure [bar],Held2020,"text, p. 5772",model values,310.227,80.69,0.0,80.69,80.63912835167437,-0.050871648325625074,abs
+ePC-SAFT,H20_F1-2_xCO2,CO2 mole fraction in water,Held2020,Figures 1-2,figure reading,323.15,100.0,0.0,0.0207,0.020571761386180967,-0.6195102116861473,rel%
+ePC-SAFT,H20_F1-2_xCO2,CO2 mole fraction in water,Held2020,Figures 1-2,figure reading,323.15,400.0,0.0,0.028,0.027715779398538202,-1.0150735766492835,rel%
+ePC-SAFT,H20_F1-2_xCO2,CO2 mole fraction in water,Held2020,Figures 1-2,figure reading,373.15,150.0,0.0,0.0185,0.01844140711274963,-0.3167183094614612,rel%
+eSAFT-VR Mie,N21_T12_xCH4_true,1e4 x_CH4 (ions as species),Novak2021,Table 12,model values,298.15,38.0,4.0,5.33,5.331884628442985,0.035358882607594566,rel%
+eSAFT-VR Mie,N21_T12_xCH4_saltfree,1e4 x_CH4 (salt-free),Novak2021,Table 12,model values,298.15,38.0,4.0,5.33,5.71588658978283,7.239898494987429,rel%
+eSAFT-VR Mie,N21_T12_xCH4_true,1e4 x_CH4 (ions as species),Novak2021,Table 12,model values,298.15,38.0,5.0,3.5,3.493751307766379,-0.17853406381773684,rel%
+eSAFT-VR Mie,N21_T12_xCH4_saltfree,1e4 x_CH4 (salt-free),Novak2021,Table 12,model values,298.15,38.0,5.0,3.5,3.808335998002311,8.809599942923164,rel%
+eSAFT-VR Mie,N21_T12_xCH4_true,1e4 x_CH4 (ions as species),Novak2021,Table 12,model values,298.15,38.0,5.0,3.73,3.7256677565527716,-0.11614593692301778,rel%
+eSAFT-VR Mie,N21_T12_xCH4_saltfree,1e4 x_CH4 (salt-free),Novak2021,Table 12,model values,298.15,38.0,5.0,3.73,4.06112620640015,8.877378187671582,rel%
+eSAFT-VR Mie,N21_T12_xCH4_true,1e4 x_CH4 (ions as species),Novak2021,Table 12,model values,298.15,38.0,6.0,3.09,3.088570296266543,-0.04626872923808589,rel%
+eSAFT-VR Mie,N21_T12_xCH4_saltfree,1e4 x_CH4 (salt-free),Novak2021,Table 12,model values,298.15,38.0,6.0,3.09,3.422304795169567,10.754200490924504,rel%
+eSAFT-VR Mie,N21_T12_xCH4_true,1e4 x_CH4 (ions as species),Novak2021,Table 12,model values,298.15,38.0,5.0,3.98,3.9794121839075727,-0.014769248553447856,rel%
+eSAFT-VR Mie,N21_T12_xCH4_saltfree,1e4 x_CH4 (salt-free),Novak2021,Table 12,model values,298.15,38.0,5.0,3.98,4.337707821925824,8.98763371672926,rel%
+eSAFT-VR Mie,N21_T12_xCH4_true,1e4 x_CH4 (ions as species),Novak2021,Table 12,model values,298.15,38.0,1.5,6.95,6.958185657408606,0.11777924328928435,rel%
+eSAFT-VR Mie,N21_T12_xCH4_saltfree,1e4 x_CH4 (salt-free),Novak2021,Table 12,model values,298.15,38.0,1.5,6.95,7.146081783644851,2.821320627983459,rel%
+eSAFT-VR Mie,N21_T12_xCH4_true,1e4 x_CH4 (ions as species),Novak2021,Table 12,model values,298.15,38.0,2.5,5.08,5.080358945179121,0.007065849982690331,rel%
+eSAFT-VR Mie,N21_T12_xCH4_saltfree,1e4 x_CH4 (salt-free),Novak2021,Table 12,model values,298.15,38.0,2.5,5.08,5.309047690985679,4.50881281467872,rel%
+eSAFT-VR Mie,N21_T12_xCH4_true,1e4 x_CH4 (ions as species),Novak2021,Table 12,model values,298.15,38.0,1.25,7.13,7.140952990073501,0.15361837410239332,rel%
+eSAFT-VR Mie,N21_T12_xCH4_saltfree,1e4 x_CH4 (salt-free),Novak2021,Table 12,model values,298.15,38.0,1.25,7.13,7.301643408405801,2.40734093135766,rel%
+eSAFT-VR Mie,N21_T12_xCH4_true,1e4 x_CH4 (ions as species),Novak2021,Table 12,model values,298.15,38.0,5.0,3.58,3.5743650563245475,-0.1574006613254908,rel%
+eSAFT-VR Mie,N21_T12_xCH4_saltfree,1e4 x_CH4 (salt-free),Novak2021,Table 12,model values,298.15,38.0,5.0,3.58,3.89620554833722,8.83255721612346,rel%
+eSAFT-VR Mie,N21_T12_xCH4_true,1e4 x_CH4 (ions as species),Novak2021,Table 12,model values,298.15,38.0,2.5,5.13,5.129617073072055,-0.007464462533046667,rel%
+eSAFT-VR Mie,N21_T12_xCH4_saltfree,1e4 x_CH4 (salt-free),Novak2021,Table 12,model values,298.15,38.0,2.5,5.13,5.360521949280224,4.493605249127164,rel%
+eSAFT-VR Mie,N21_T12_xCH4_true,1e4 x_CH4 (ions as species),Novak2021,Table 12,model values,298.15,38.0,1.25,6.46,6.4568577318302065,-0.04864192213303031,rel%
+eSAFT-VR Mie,N21_T12_xCH4_saltfree,1e4 x_CH4 (salt-free),Novak2021,Table 12,model values,298.15,38.0,1.25,6.46,6.602164359576241,2.200686680746755,rel%

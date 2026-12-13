@@ -1,0 +1,128 @@
+{
+ "meta": {
+  "model_key": "swl22",
+  "entrant": "sw_liu2022_ascomputed",
+  "fit_file": "final_results/FINAL_v12/refit_sw_liu2022_ascomputed_G2_warm.json",
+  "n_params": 11,
+  "n_moved": 11,
+  "n_at_bound": 0,
+  "n_rows_fit": 1444,
+  "nfev": 43,
+  "objective_published": 46.99109561147881,
+  "objective_refit": 45.52414227085347,
+  "start": "warm",
+  "published_column": "published values"
+ },
+ "parameters": [
+  {
+   "name": "liu_a",
+   "unit_code": "",
+   "note": "Liu 2022 eq. 9 coefficient",
+   "published": -2.8573473,
+   "refit": -2.857175184178921,
+   "lo": -8.572041899999999,
+   "hi": 2.8573473,
+   "at_bound": false
+  },
+  {
+   "name": "liu_b",
+   "unit_code": "",
+   "note": "Liu 2022 eq. 9 coefficient",
+   "published": 6.3293053,
+   "refit": 6.330063885652548,
+   "lo": -6.3293053,
+   "hi": 18.987915899999997,
+   "at_bound": false
+  },
+  {
+   "name": "liu_c",
+   "unit_code": "",
+   "note": "Liu 2022 eq. 9 coefficient",
+   "published": -0.34160434,
+   "refit": -0.34160397015286825,
+   "lo": -1.02481302,
+   "hi": 0.34160434,
+   "at_bound": false
+  },
+  {
+   "name": "liu_d",
+   "unit_code": "",
+   "note": "Liu 2022 eq. 9 coefficient",
+   "published": -0.28335336,
+   "refit": -0.2833534101020049,
+   "lo": -0.85006008,
+   "hi": 0.28335336,
+   "at_bound": false
+  },
+  {
+   "name": "liu_e",
+   "unit_code": "",
+   "note": "Liu 2022 eq. 9 coefficient",
+   "published": -0.0025718601,
+   "refit": -0.002571860396496801,
+   "lo": -0.0077155803,
+   "hi": 0.0025718601,
+   "at_bound": false
+  },
+  {
+   "name": "liu_f",
+   "unit_code": "",
+   "note": "Liu 2022 eq. 9 coefficient",
+   "published": 0.020490231,
+   "refit": 0.020490225365126156,
+   "lo": -0.020490231,
+   "hi": 0.06147069300000001,
+   "at_bound": false
+  },
+  {
+   "name": "liu_g",
+   "unit_code": "",
+   "note": "Liu 2022 eq. 9 coefficient",
+   "published": 5.2902404,
+   "refit": 5.2906065229367485,
+   "lo": -5.2902404,
+   "hi": 15.8707212,
+   "at_bound": false
+  },
+  {
+   "name": "liu_h",
+   "unit_code": "",
+   "note": "Liu 2022 eq. 9 coefficient",
+   "published": -2.9811106,
+   "refit": -2.980739530429801,
+   "lo": -8.9433318,
+   "hi": 2.9811106,
+   "at_bound": false
+  },
+  {
+   "name": "liu_i",
+   "unit_code": "",
+   "note": "Liu 2022 eq. 9 coefficient",
+   "published": 1.0899517,
+   "refit": 1.0899898502192833,
+   "lo": -1.0899517,
+   "hi": 3.2698551,
+   "at_bound": false
+  },
+  {
+   "name": "liu_j",
+   "unit_code": "",
+   "note": "Liu 2022 eq. 9 coefficient",
+   "published": -0.073218006,
+   "refit": -0.07321677077732372,
+   "lo": -0.219654018,
+   "hi": 0.073218006,
+   "at_bound": false
+  },
+  {
+   "name": "kna_co2",
+   "unit_code": "",
+   "note": "gas-rich-phase kij (SW 1992 value)",
+   "published": 0.1896,
+   "refit": 0.1896011216710271,
+   "lo": -0.2,
+   "hi": 0.6,
+   "at_bound": false
+  }
+ ]
+}

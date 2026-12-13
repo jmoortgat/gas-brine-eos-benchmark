@@ -1,0 +1,898 @@
+{
+ "meta": {
+  "model_key": "msecpaplus",
+  "entrant": "ecpa_plus_v2_born_f",
+  "fit_file": "final_results/FINAL_v12/refit_ecpa_plus_v2_born_f_G2_warm.json",
+  "n_params": 88,
+  "n_moved": 85,
+  "n_at_bound": 0,
+  "n_rows_fit": 4637,
+  "nfev": 454,
+  "objective_published": 18.39857724435253,
+  "objective_refit": 16.738124611704734,
+  "start": "warm",
+  "published_column": "none: the fit is the model's only parameter set"
+ },
+ "parameters": [
+  {
+   "name": "sig_Na",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 2.4316860846010524,
+   "refit": 2.431762995613244,
+   "lo": 2.0,
+   "hi": 3.0,
+   "at_bound": false
+  },
+  {
+   "name": "sig_Cl",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 2.906871992144456,
+   "refit": 2.9072090918914815,
+   "lo": 2.9,
+   "hi": 3.7,
+   "at_bound": false
+  },
+  {
+   "name": "sig_K",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 3.0877882320208423,
+   "refit": 3.0877896896467307,
+   "lo": 2.6,
+   "hi": 3.1,
+   "at_bound": false
+  },
+  {
+   "name": "sig_Ca",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 2.033941697466949,
+   "refit": 2.0341783209241577,
+   "lo": 2.0,
+   "hi": 2.9,
+   "at_bound": false
+  },
+  {
+   "name": "sig_Mg",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 2.3391474839591018,
+   "refit": 2.3391633467704533,
+   "lo": 1.4,
+   "hi": 2.4,
+   "at_bound": false
+  },
+  {
+   "name": "sig_SO4",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 2.9904356105668417,
+   "refit": 2.9904361347471604,
+   "lo": 2.4,
+   "hi": 4.9,
+   "at_bound": false
+  },
+  {
+   "name": "Rb_Na",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 1.6740906005186893,
+   "refit": 1.6741373075252006,
+   "lo": 1.48,
+   "hi": 1.88,
+   "at_bound": false
+  },
+  {
+   "name": "Rb_Cl",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 1.7530902223414364,
+   "refit": 1.753213555178862,
+   "lo": 1.74,
+   "hi": 2.14,
+   "at_bound": false
+  },
+  {
+   "name": "Rb_K",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 2.36631369095149,
+   "refit": 2.3663141556204317,
+   "lo": 1.97,
+   "hi": 2.37,
+   "at_bound": false
+  },
+  {
+   "name": "Rb_Ca",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 1.7131276295615143,
+   "refit": 1.7131703262588076,
+   "lo": 1.6600000000000001,
+   "hi": 2.06,
+   "at_bound": false
+  },
+  {
+   "name": "Rb_Mg",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 1.2614410300451153,
+   "refit": 1.2614913455926633,
+   "lo": 1.2550000000000001,
+   "hi": 1.655,
+   "at_bound": false
+  },
+  {
+   "name": "Rb_SO4",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 2.264091148525586,
+   "refit": 2.2640895162902437,
+   "lo": 2.0999999999999996,
+   "hi": 2.5,
+   "at_bound": false
+  },
+  {
+   "name": "dU_Na_kK",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 0.7095277437724112,
+   "refit": 0.7097413571937121,
+   "lo": -3.0,
+   "hi": 3.0,
+   "at_bound": false
+  },
+  {
+   "name": "dU_Cl_kK",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 0.047958681313106766,
+   "refit": 0.04858784936993388,
+   "lo": -3.0,
+   "hi": 3.0,
+   "at_bound": false
+  },
+  {
+   "name": "dU_K_kK",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 0.35844754858535754,
+   "refit": 0.3589488799218965,
+   "lo": -3.0,
+   "hi": 3.0,
+   "at_bound": false
+  },
+  {
+   "name": "dU_Ca_kK",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 0.11490570958724033,
+   "refit": 0.11547053845189481,
+   "lo": -3.0,
+   "hi": 3.0,
+   "at_bound": false
+  },
+  {
+   "name": "dU_Mg_kK",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 1.3643571983665748,
+   "refit": 1.3646749216538625,
+   "lo": -3.0,
+   "hi": 3.0,
+   "at_bound": false
+  },
+  {
+   "name": "dU_SO4_kK",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 0.7497632536532146,
+   "refit": 0.7497576338691845,
+   "lo": -3.0,
+   "hi": 3.0,
+   "at_bound": false
+  },
+  {
+   "name": "alpha0_Mg",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 0.19417255834321645,
+   "refit": 0.194364808443812,
+   "lo": 0.05,
+   "hi": 2.5,
+   "at_bound": false
+  },
+  {
+   "name": "BPen_Na",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 41.329999459278696,
+   "refit": 41.3356206010956,
+   "lo": -150.0,
+   "hi": 100.0,
+   "at_bound": false
+  },
+  {
+   "name": "BPen_Cl",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": -60.6541245333204,
+   "refit": -60.622893726093565,
+   "lo": -150.0,
+   "hi": 100.0,
+   "at_bound": false
+  },
+  {
+   "name": "BPen_K",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 47.7655530447972,
+   "refit": 47.775208394570626,
+   "lo": -150.0,
+   "hi": 100.0,
+   "at_bound": false
+  },
+  {
+   "name": "BPen_Ca",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 82.08029007552611,
+   "refit": 82.0820012248046,
+   "lo": -150.0,
+   "hi": 100.0,
+   "at_bound": false
+  },
+  {
+   "name": "BPen_Mg",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 62.27807999190151,
+   "refit": 62.28352183777426,
+   "lo": -150.0,
+   "hi": 100.0,
+   "at_bound": false
+  },
+  {
+   "name": "BPen_SO4",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": -124.87785487990247,
+   "refit": -124.8779840356761,
+   "lo": -150.0,
+   "hi": 100.0,
+   "at_bound": false
+  },
+  {
+   "name": "A_co2_Na_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 26.11263366589708,
+   "refit": 26.112264488900394,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "A_co2_Cl_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": -9.187521683020208,
+   "refit": -9.186955125227627,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "A_co2_K_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 21.181556295677694,
+   "refit": 21.182114523777003,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "A_co2_Ca_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 4.802057030024713,
+   "refit": 49.21152801300423,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "A_co2_Mg_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 20.33189357145349,
+   "refit": 58.32341796042104,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "A_co2_SO4_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": -31.91693211601045,
+   "refit": -31.916560529217044,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "B_co2_Na_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 3.8243816995729674,
+   "refit": 3.823927746355764,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "B_co2_Cl_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": -0.6608882255649462,
+   "refit": -0.6607544160534644,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "B_co2_K_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": -1.4282320156982848,
+   "refit": -1.4276298250492658,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "B_co2_Ca_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 38.144572425934314,
+   "refit": -6.907356205640696,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "B_co2_Mg_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 17.92125023983158,
+   "refit": -19.002489823594857,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "B_co2_SO4_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 23.05709707847818,
+   "refit": 23.057257839887512,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "A_ch4_Na_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 39.50664658479276,
+   "refit": 39.506188677199646,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "A_ch4_Cl_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": -14.525185138175232,
+   "refit": -14.52498914106684,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "A_ch4_K_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 6.968948111059461,
+   "refit": 6.969155816892993,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "A_ch4_Ca_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 23.92813384089112,
+   "refit": 23.928182389935728,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "A_ch4_Mg_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 30.002619920449717,
+   "refit": 30.002635152985533,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "A_ch4_SO4_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": -17.028387312955964,
+   "refit": -17.02838608712465,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "B_ch4_Na_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 1.8180475116449486,
+   "refit": 1.817824647153401,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "B_ch4_Cl_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": -8.065276401283228,
+   "refit": -8.065219125438077,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "B_ch4_K_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 32.609714400699545,
+   "refit": 32.609790620813015,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "B_ch4_Ca_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 74.44291998280673,
+   "refit": 74.44292259303262,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "B_ch4_Mg_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 55.71126334872355,
+   "refit": 55.71126895031114,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "B_ch4_SO4_kJ",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": -22.22482850557423,
+   "refit": -22.22482716419215,
+   "lo": -80.0,
+   "hi": 80.0,
+   "at_bound": false
+  },
+  {
+   "name": "s_hyd",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 0.32751002995037254,
+   "refit": 0.328580920873694,
+   "lo": 0.25,
+   "hi": 4.0,
+   "at_bound": false
+  },
+  {
+   "name": "alfa_Na_K",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 548.8323065592549,
+   "refit": 548.7331417903706,
+   "lo": -6000.0,
+   "hi": 6000.0,
+   "at_bound": false
+  },
+  {
+   "name": "Talfa_Na_K",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 161.65826743757196,
+   "refit": 161.83736808321717,
+   "lo": 50.0,
+   "hi": 1500.0,
+   "at_bound": false
+  },
+  {
+   "name": "alfa_Cl_K",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 3039.4045451277743,
+   "refit": 3039.5406370220226,
+   "lo": -6000.0,
+   "hi": 6000.0,
+   "at_bound": false
+  },
+  {
+   "name": "Talfa_Cl_K",
+   "unit_code": "",
+   "note": "phase-4 co-fit bracket (brackets_phase4.json)",
+   "published": 371.5348921924213,
+   "refit": 373.4236373862433,
+   "lo": 50.0,
+   "hi": 1500.0,
+   "at_bound": false
+  },
+  {
+   "name": "Ak13",
+   "unit_code": "-",
+   "note": "water-gas binary lever, ecpa_ours bracket rule",
+   "published": -0.45488117316807375,
+   "refit": -0.4548828495588565,
+   "lo": -0.6823217597521106,
+   "hi": -0.22744058658403687,
+   "at_bound": false
+  },
+  {
+   "name": "Bk13",
+   "unit_code": "-",
+   "note": "water-gas binary lever, ecpa_ours bracket rule",
+   "published": 1.4506694976067516,
+   "refit": 1.4507274009618387,
+   "lo": 0.7253347488033758,
+   "hi": 2.1760042464101272,
+   "at_bound": false
+  },
+  {
+   "name": "Ck13",
+   "unit_code": "-",
+   "note": "water-gas binary lever, ecpa_ours bracket rule",
+   "published": -0.8981003839391655,
+   "refit": -0.8981012191231943,
+   "lo": -1.0481003839391654,
+   "hi": -0.7481003839391654,
+   "at_bound": false
+  },
+  {
+   "name": "CO2X_B0",
+   "unit_code": "-",
+   "note": "water-gas binary lever, ecpa_ours bracket rule",
+   "published": -3.3251832468163274,
+   "refit": -3.3251953299994708,
+   "lo": -4.9877748702244915,
+   "hi": -1.6625916234081637,
+   "at_bound": false
+  },
+  {
+   "name": "CO2X_B1",
+   "unit_code": "-",
+   "note": "water-gas binary lever, ecpa_ours bracket rule",
+   "published": 10.985881888988153,
+   "refit": 10.986352556009031,
+   "lo": 5.492940944494077,
+   "hi": 16.47882283348223,
+   "at_bound": false
+  },
+  {
+   "name": "CO2X_B2",
+   "unit_code": "-",
+   "note": "water-gas binary lever, ecpa_ours bracket rule",
+   "published": -4.32729792624861,
+   "refit": -4.327192968408589,
+   "lo": -6.490946889372915,
+   "hi": -2.163648963124305,
+   "at_bound": false
+  },
+  {
+   "name": "Ak12",
+   "unit_code": "-",
+   "note": "water-gas binary lever, ecpa_ours bracket rule",
+   "published": -4.032971880780201,
+   "refit": -4.032939092443909,
+   "lo": -6.049457821170301,
+   "hi": -2.0164859403901003,
+   "at_bound": false
+  },
+  {
+   "name": "Bk12",
+   "unit_code": "-",
+   "note": "water-gas binary lever, ecpa_ours bracket rule",
+   "published": 5.580241490964098,
+   "refit": 5.580427330208417,
+   "lo": 2.790120745482049,
+   "hi": 8.370362236446146,
+   "at_bound": false
+  },
+  {
+   "name": "Ck12",
+   "unit_code": "-",
+   "note": "water-gas binary lever, ecpa_ours bracket rule",
+   "published": -1.759142009162592,
+   "refit": -1.7591415582903671,
+   "lo": -1.909142009162592,
+   "hi": -1.609142009162592,
+   "at_bound": false
+  },
+  {
+   "name": "tr_n2_k0",
+   "unit_code": "-",
+   "note": "transfer gas refitted (TRANSFER_REFIT)",
+   "published": -6.218121815664024,
+   "refit": -6.218123165545749,
+   "lo": -9.327182723496037,
+   "hi": -3.109060907832012,
+   "at_bound": false
+  },
+  {
+   "name": "tr_n2_k1",
+   "unit_code": "-",
+   "note": "transfer gas refitted (TRANSFER_REFIT)",
+   "published": 8.624878785906645,
+   "refit": 8.624882498146691,
+   "lo": 4.312439392953323,
+   "hi": 12.937318178859968,
+   "at_bound": false
+  },
+  {
+   "name": "tr_n2_k2",
+   "unit_code": "-",
+   "note": "transfer gas refitted (TRANSFER_REFIT)",
+   "published": -2.8912499399257054,
+   "refit": -2.8912502824208293,
+   "lo": -4.336874909888558,
+   "hi": -1.4456249699628527,
+   "at_bound": false
+  },
+  {
+   "name": "tr_n2_snacl",
+   "unit_code": "-",
+   "note": "transfer gas refitted (TRANSFER_REFIT)",
+   "published": 1.0,
+   "refit": 0.9999996850096193,
+   "lo": 0.25,
+   "hi": 4.0,
+   "at_bound": false
+  },
+  {
+   "name": "tr_h2_k0",
+   "unit_code": "-",
+   "note": "transfer gas refitted (TRANSFER_REFIT)",
+   "published": -5.7696387615281735,
+   "refit": -5.769636735708385,
+   "lo": -8.65445814229226,
+   "hi": -2.8848193807640867,
+   "at_bound": false
+  },
+  {
+   "name": "tr_h2_k1",
+   "unit_code": "-",
+   "note": "transfer gas refitted (TRANSFER_REFIT)",
+   "published": 9.669194272733248,
+   "refit": 9.669209103857003,
+   "lo": 4.834597136366624,
+   "hi": 14.503791409099872,
+   "at_bound": false
+  },
+  {
+   "name": "tr_h2_k2",
+   "unit_code": "-",
+   "note": "transfer gas refitted (TRANSFER_REFIT)",
+   "published": -3.7680949119735145,
+   "refit": -3.7680915611063535,
+   "lo": -5.652142367960272,
+   "hi": -1.8840474559867573,
+   "at_bound": false
+  },
+  {
+   "name": "tr_c2h6_k0",
+   "unit_code": "-",
+   "note": "transfer gas refitted (TRANSFER_REFIT)",
+   "published": -2.411278526617781,
+   "refit": -2.4112764631480457,
+   "lo": -3.6169177899266716,
+   "hi": -1.2056392633088906,
+   "at_bound": false
+  },
+  {
+   "name": "tr_c2h6_k1",
+   "unit_code": "-",
+   "note": "transfer gas refitted (TRANSFER_REFIT)",
+   "published": 3.2187314005074934,
+   "refit": 3.218744081656822,
+   "lo": 1.6093657002537467,
+   "hi": 4.82809710076124,
+   "at_bound": false
+  },
+  {
+   "name": "tr_c2h6_k2",
+   "unit_code": "-",
+   "note": "transfer gas refitted (TRANSFER_REFIT)",
+   "published": -0.9664668671259876,
+   "refit": -0.9664647610513326,
+   "lo": -1.4497003006889815,
+   "hi": -0.4832334335629938,
+   "at_bound": false
+  },
+  {
+   "name": "tr_c2h6_snacl",
+   "unit_code": "-",
+   "note": "transfer gas refitted (TRANSFER_REFIT)",
+   "published": 0.7223609951437595,
+   "refit": 0.7223609951437591,
+   "lo": 0.25,
+   "hi": 4.0,
+   "at_bound": false
+  },
+  {
+   "name": "tr_c2h6_sk",
+   "unit_code": "-",
+   "note": "transfer gas refitted (TRANSFER_REFIT)",
+   "published": 1.398339825543222,
+   "refit": 1.398339825543222,
+   "lo": 0.25,
+   "hi": 4.0,
+   "at_bound": false
+  },
+  {
+   "name": "tr_c3h8_k0",
+   "unit_code": "-",
+   "note": "transfer gas refitted (TRANSFER_REFIT)",
+   "published": -2.233405994037346,
+   "refit": -2.233407913900194,
+   "lo": -3.350108991056019,
+   "hi": -1.116702997018673,
+   "at_bound": false
+  },
+  {
+   "name": "tr_c3h8_k1",
+   "unit_code": "-",
+   "note": "transfer gas refitted (TRANSFER_REFIT)",
+   "published": 2.9298449833550526,
+   "refit": 2.9298413696749837,
+   "lo": 1.4649224916775263,
+   "hi": 4.3947674750325785,
+   "at_bound": false
+  },
+  {
+   "name": "tr_c3h8_k2",
+   "unit_code": "-",
+   "note": "transfer gas refitted (TRANSFER_REFIT)",
+   "published": -0.8912050242961103,
+   "refit": -0.8912063397984635,
+   "lo": -1.3368075364441654,
+   "hi": -0.44560251214805513,
+   "at_bound": false
+  },
+  {
+   "name": "tr_c3h8_snacl",
+   "unit_code": "-",
+   "note": "transfer gas refitted (TRANSFER_REFIT)",
+   "published": 0.8415058236550927,
+   "refit": 0.8415051667208868,
+   "lo": 0.25,
+   "hi": 4.0,
+   "at_bound": false
+  },
+  {
+   "name": "tr_c3h8_sk",
+   "unit_code": "-",
+   "note": "transfer gas refitted (TRANSFER_REFIT)",
+   "published": 1.6755006862972093,
+   "refit": 1.6755006862972095,
+   "lo": 0.25,
+   "hi": 4.0,
+   "at_bound": false
+  },
+  {
+   "name": "born_b1_Ca",
+   "unit_code": "-",
+   "note": "Born(T) law of Ca2+/Mg2+ (ms_ecpa_plus.born)",
+   "published": 0.3651,
+   "refit": 0.3652056460298392,
+   "lo": -1.0,
+   "hi": 2.0,
+   "at_bound": false
+  },
+  {
+   "name": "born_b2_Ca",
+   "unit_code": "-",
+   "note": "Born(T) law of Ca2+/Mg2+ (ms_ecpa_plus.born)",
+   "published": -0.0137,
+   "refit": -0.013639596568748136,
+   "lo": -1.0,
+   "hi": 1.0,
+   "at_bound": false
+  },
+  {
+   "name": "born_dA_Ca",
+   "unit_code": "cm3/mol",
+   "note": "Born(T) law of Ca2+/Mg2+ (ms_ecpa_plus.born)",
+   "published": -51.76,
+   "refit": -51.751215417791926,
+   "lo": -150.0,
+   "hi": 50.0,
+   "at_bound": false
+  },
+  {
+   "name": "born_dC_Ca",
+   "unit_code": "cm3/mol",
+   "note": "Born(T) law of Ca2+/Mg2+ (ms_ecpa_plus.born)",
+   "published": -0.153,
+   "refit": -0.14155855124812433,
+   "lo": -150.0,
+   "hi": 150.0,
+   "at_bound": false
+  },
+  {
+   "name": "born_b1_Mg",
+   "unit_code": "-",
+   "note": "Born(T) law of Ca2+/Mg2+ (ms_ecpa_plus.born)",
+   "published": 0.3303,
+   "refit": 0.33042038866040135,
+   "lo": -1.0,
+   "hi": 2.0,
+   "at_bound": false
+  },
+  {
+   "name": "born_b2_Mg",
+   "unit_code": "-",
+   "note": "Born(T) law of Ca2+/Mg2+ (ms_ecpa_plus.born)",
+   "published": -0.0212,
+   "refit": -0.021118438429325703,
+   "lo": -1.0,
+   "hi": 1.0,
+   "at_bound": false
+  },
+  {
+   "name": "born_dA_Mg",
+   "unit_code": "cm3/mol",
+   "note": "Born(T) law of Ca2+/Mg2+ (ms_ecpa_plus.born)",
+   "published": -44.458,
+   "refit": -44.458243754263776,
+   "lo": -150.0,
+   "hi": 50.0,
+   "at_bound": false
+  },
+  {
+   "name": "born_dC_Mg",
+   "unit_code": "cm3/mol",
+   "note": "Born(T) law of Ca2+/Mg2+ (ms_ecpa_plus.born)",
+   "published": 1.907,
+   "refit": 1.917651637909529,
+   "lo": -150.0,
+   "hi": 150.0,
+   "at_bound": false
+  }
+ ]
+}

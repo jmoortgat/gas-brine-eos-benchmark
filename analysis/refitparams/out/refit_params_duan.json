@@ -1,0 +1,198 @@
+{
+ "meta": {
+  "model_key": "duan",
+  "entrant": "duan",
+  "fit_file": "final_results/FINAL_v12/refit_duan_G2_warm.json",
+  "n_params": 18,
+  "n_moved": 18,
+  "n_at_bound": 0,
+  "n_rows_fit": 2451,
+  "nfev": 1010,
+  "objective_published": 23.14587129798122,
+  "objective_refit": 22.608637368739867,
+  "start": "warm",
+  "published_column": "published values"
+ },
+ "parameters": [
+  {
+   "name": "co2:lam_c1",
+   "unit_code": "",
+   "note": "lambda_CO2-Na, DS2003 Table 2",
+   "published": -0.411370585,
+   "refit": -0.3746707178632789,
+   "lo": -1.411370585,
+   "hi": 0.588629415,
+   "at_bound": false
+  },
+  {
+   "name": "co2:lam_c2",
+   "unit_code": "",
+   "note": "lambda_CO2-Na, DS2003 Table 2",
+   "published": 0.000607632013,
+   "refit": 0.0006044009818160897,
+   "lo": -0.001392367987,
+   "hi": 0.002607632013,
+   "at_bound": false
+  },
+  {
+   "name": "co2:lam_c3",
+   "unit_code": "",
+   "note": "lambda_CO2-Na, DS2003 Table 2",
+   "published": 97.5347708,
+   "refit": 88.49160269650785,
+   "lo": -102.4652292,
+   "hi": 297.5347708,
+   "at_bound": false
+  },
+  {
+   "name": "co2:lam_c8",
+   "unit_code": "",
+   "note": "lambda_CO2-Na, DS2003 Table 2",
+   "published": -0.0237622469,
+   "refit": -0.04630825363458427,
+   "lo": -0.12376224690000001,
+   "hi": 0.0762377531,
+   "at_bound": false
+  },
+  {
+   "name": "co2:lam_c9",
+   "unit_code": "",
+   "note": "lambda_CO2-Na, DS2003 Table 2",
+   "published": 0.0170656236,
+   "refit": 0.026346340565767554,
+   "lo": -0.08293437640000001,
+   "hi": 0.1170656236,
+   "at_bound": false
+  },
+  {
+   "name": "co2:lam_c11",
+   "unit_code": "",
+   "note": "lambda_CO2-Na, DS2003 Table 2",
+   "published": 1.41335834e-05,
+   "refit": 8.710950789840729e-06,
+   "lo": -0.00018586641660000002,
+   "hi": 0.0002141335834,
+   "at_bound": false
+  },
+  {
+   "name": "co2:zeta_c1",
+   "unit_code": "",
+   "note": "zeta_CO2-Na-Cl, DS2003 Table 2",
+   "published": 0.000336389723,
+   "refit": -0.0005511740356636315,
+   "lo": -0.001663610277,
+   "hi": 0.002336389723,
+   "at_bound": false
+  },
+  {
+   "name": "co2:zeta_c2",
+   "unit_code": "",
+   "note": "zeta_CO2-Na-Cl, DS2003 Table 2",
+   "published": -1.9829898e-05,
+   "refit": -2.317260551862746e-05,
+   "lo": -5.9829898e-05,
+   "hi": 2.0170102000000004e-05,
+   "at_bound": false
+  },
+  {
+   "name": "co2:zeta_c8",
+   "unit_code": "",
+   "note": "zeta_CO2-Na-Cl, DS2003 Table 2",
+   "published": 0.0021222083,
+   "refit": 0.0014099033055517893,
+   "lo": -0.007877791700000001,
+   "hi": 0.0121222083,
+   "at_bound": false
+  },
+  {
+   "name": "co2:zeta_c9",
+   "unit_code": "",
+   "note": "zeta_CO2-Na-Cl, DS2003 Table 2",
+   "published": -0.00524873303,
+   "refit": -0.004081798727074832,
+   "lo": -0.02524873303,
+   "hi": 0.01475126697,
+   "at_bound": false
+  },
+  {
+   "name": "co2:so4_coeff",
+   "unit_code": "",
+   "note": "+0.07 mSO4 term, Duan 2006 eq. (9)",
+   "published": 0.07,
+   "refit": -0.12441314522565855,
+   "lo": -0.2,
+   "hi": 0.3,
+   "at_bound": false
+  },
+  {
+   "name": "ch4:lam_c1",
+   "unit_code": "",
+   "note": "lambda_CH4-Na, DM2006 Table 3",
+   "published": -0.81222036,
+   "refit": -0.6759820855137704,
+   "lo": -2.43666108,
+   "hi": 0.81222036,
+   "at_bound": false
+  },
+  {
+   "name": "ch4:lam_c2",
+   "unit_code": "",
+   "note": "lambda_CH4-Na, DM2006 Table 3",
+   "published": 0.0010635172,
+   "refit": 0.00097202621608965,
+   "lo": -0.0010635172,
+   "hi": 0.0031905516,
+   "at_bound": false
+  },
+  {
+   "name": "ch4:lam_c3",
+   "unit_code": "",
+   "note": "lambda_CH4-Na, DM2006 Table 3",
+   "published": 188.94036,
+   "refit": 156.06188890612793,
+   "lo": -188.94036,
+   "hi": 566.8210799999999,
+   "at_bound": false
+  },
+  {
+   "name": "ch4:lam_c6",
+   "unit_code": "",
+   "note": "lambda_CH4-Na, DM2006 Table 3",
+   "published": 4.4105635e-05,
+   "refit": 4.737488463121331e-05,
+   "lo": -5.5894365e-05,
+   "hi": 0.00014410563500000001,
+   "at_bound": false
+  },
+  {
+   "name": "ch4:lam_c10",
+   "unit_code": "",
+   "note": "lambda_CH4-Na, DM2006 Table 3",
+   "published": -4.6797718e-11,
+   "refit": 1.0513582084544755e-10,
+   "lo": -1.046797718e-09,
+   "hi": 9.53202282e-10,
+   "at_bound": false
+  },
+  {
+   "name": "ch4:xi_c1",
+   "unit_code": "",
+   "note": "xi_CH4-Na-Cl, DM2006 Table 3",
+   "published": -0.0029903571,
+   "refit": -0.008573541402825818,
+   "lo": -0.0089710713,
+   "hi": 0.0029903571,
+   "at_bound": false
+  },
+  {
+   "name": "ch4:lam_so4",
+   "unit_code": "",
+   "note": "lam_CH4-SO4, DM2006 eq. (15)",
+   "published": 0.0332,
+   "refit": 0.026113263213024096,
+   "lo": -0.1,
+   "hi": 0.2,
+   "at_bound": false
+  }
+ ]
+}

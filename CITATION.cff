@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite both the software itself and the
+  companion journal article below.
+title: "gas-brine-eos-benchmark: code and results of a benchmark of eight thermodynamic models for gas-brine phase equilibria"
+type: software
+authors:
+  - family-names: Moortgat
+    given-names: Joachim
+    affiliation: "School of Earth Sciences, The Ohio State University"
+    orcid: "https://orcid.org/0000-0002-0259-3597"
+repository-code: "https://github.com/jmoortgat/gas-brine-eos-benchmark"
+license: MIT
+version: 1.0.0
+keywords:
+  - equation of state
+  - phase equilibrium
+  - gas solubility
+  - brine
+  - CO2 storage
+  - hydrogen storage
+  - benchmark
+preferred-citation:
+  type: article
+  title: "A comprehensive benchmark of eight thermodynamic models for gas-brine phase equilibria"
+  authors:
+    - family-names: Moortgat
+      given-names: Joachim
+  journal: "Fuel"
+  year: 2026
+  number: "142685"
+  doi: 10.1016/j.fuel.2026.142685
+references:
+  - type: dataset
+    title: "GasBrineBench: a benchmark dataset of experimental gas-brine thermodynamic data"
+    authors:
+      - family-names: Moortgat
+        given-names: Joachim
+    version: v1.2.0
+    year: 2026
+    doi: 10.5281/zenodo.23243932

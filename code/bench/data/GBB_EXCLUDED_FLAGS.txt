@@ -1,0 +1,10 @@
+# GasBrineBench v1.2 (branch v1.2, a2ed9a7, untagged) (a2ed9a7bb1ba5dd9f3dd2366c93d845de5c38c03) gasbrinebench/vocab.py DEFAULT_EXCLUDED_FLAGS; written by vendor_gbb.py, do not edit
+gas-out-of-scope
+hydrate-regime
+condensed-phase-uncertain
+fugacity-as-pressure
+subfreezing
+volume-basis-uncertain
+pressure-unstated
+calculated-not-measured
+figure-digitized

@@ -1,0 +1,18 @@
+# SAFT interpreter (Python >= 3.11): ePC-SAFT and eSAFT-VR Mie.
+# Versions used for Paper V: Python 3.11.8 and 3.12.6, numpy 1.26.4, scipy 1.17.1,
+# pandas 3.0.5, numba 0.67.0, teqp 0.23.2, pcsaft 1.5.0 (built from source).
+numpy==1.26.4
+scipy>=1.11
+pandas>=2.0
+numba>=0.59
+teqp==0.23.2
+# sgtpy: only for the reference engine of eSAFT-VR Mie (entrant esaft_vr_mie); Paper V used teqp (esaft_vr_mie_teqp_nb)
+Cython
+wheel
+setuptools
+pytest>=7
+# pcsaft 1.5.0: the PyPI sdist does not build; build from the git repository,
+# see code/bench/models/epcsaft/README.md:
+#   git clone --recurse-submodules https://github.com/zmeri/PC-SAFT.git
+#   git -C PC-SAFT checkout v1.5.0
+#   pip install --no-build-isolation ./PC-SAFT

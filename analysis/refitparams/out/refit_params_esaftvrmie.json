@@ -1,0 +1,338 @@
+{
+ "meta": {
+  "model_key": "esaftvrmie",
+  "entrant": "esaft_vr_mie_teqp_nb",
+  "fit_file": "final_results/FINAL_v12/refit_esaft_vr_mie_teqp_nb_G2_warm.json",
+  "n_params": 32,
+  "n_moved": 32,
+  "n_at_bound": 1,
+  "n_rows_fit": 3769,
+  "nfev": 238,
+  "objective_published": 844.0459813488997,
+  "objective_refit": 27.38947342571152,
+  "start": "warm",
+  "published_column": "published values"
+ },
+ "parameters": [
+  {
+   "name": "sigma_Na",
+   "unit_code": "A",
+   "note": "ion segment diameter (Selam T5)",
+   "published": 2.1607,
+   "refit": 2.0439082688564927,
+   "lo": 1.51249,
+   "hi": 3.02498,
+   "at_bound": false
+  },
+  {
+   "name": "eps0_wi_Na",
+   "unit_code": "K",
+   "note": "water-ion eps0 (Novak T3/eq 23)",
+   "published": 1620.7,
+   "refit": 381.9865129392933,
+   "lo": 50.0,
+   "hi": 3500.0,
+   "at_bound": false
+  },
+  {
+   "name": "eps1_wi_Na",
+   "unit_code": "K",
+   "note": "water-ion eps1 (Novak eq 23)",
+   "published": 263.62,
+   "refit": 286.3104290631468,
+   "lo": -1500.0,
+   "hi": 1500.0,
+   "at_bound": false
+  },
+  {
+   "name": "eps_co2_Na",
+   "unit_code": "K",
+   "note": "co2-ion dispersion energy (Novak T8)",
+   "published": 129.93,
+   "refit": 291.9945403976556,
+   "lo": 0.0,
+   "hi": 3000.0,
+   "at_bound": false
+  },
+  {
+   "name": "eps_ch4_Na",
+   "unit_code": "K",
+   "note": "ch4-ion dispersion energy (Novak T8)",
+   "published": 13.84,
+   "refit": 300.34252502163093,
+   "lo": 0.0,
+   "hi": 3000.0,
+   "at_bound": false
+  },
+  {
+   "name": "sigma_Cl",
+   "unit_code": "A",
+   "note": "ion segment diameter (Selam T5)",
+   "published": 3.0999,
+   "refit": 2.856809646222214,
+   "lo": 2.16993,
+   "hi": 4.33986,
+   "at_bound": false
+  },
+  {
+   "name": "eps0_wi_Cl",
+   "unit_code": "K",
+   "note": "water-ion eps0 (Novak T3/eq 23)",
+   "published": 420.46,
+   "refit": 719.2669270466016,
+   "lo": 50.0,
+   "hi": 3500.0,
+   "at_bound": false
+  },
+  {
+   "name": "eps1_wi_Cl",
+   "unit_code": "K",
+   "note": "water-ion eps1 (Novak eq 23)",
+   "published": -123.09,
+   "refit": -52.29577842282583,
+   "lo": -1500.0,
+   "hi": 1500.0,
+   "at_bound": false
+  },
+  {
+   "name": "eps_co2_Cl",
+   "unit_code": "K",
+   "note": "co2-ion dispersion energy (Novak T8)",
+   "published": 190.83,
+   "refit": 224.7887424478048,
+   "lo": 0.0,
+   "hi": 3000.0,
+   "at_bound": false
+  },
+  {
+   "name": "eps_ch4_Cl",
+   "unit_code": "K",
+   "note": "ch4-ion dispersion energy (Novak T8)",
+   "published": 47.44,
+   "refit": 41.90565444191474,
+   "lo": 0.0,
+   "hi": 3000.0,
+   "at_bound": false
+  },
+  {
+   "name": "sigma_K",
+   "unit_code": "A",
+   "note": "ion segment diameter (Selam T5)",
+   "published": 2.6273,
+   "refit": 2.350923225685091,
+   "lo": 1.8391099999999998,
+   "hi": 3.6782199999999996,
+   "at_bound": false
+  },
+  {
+   "name": "eps0_wi_K",
+   "unit_code": "K",
+   "note": "water-ion eps0 (Novak T3/eq 23)",
+   "published": 1134.9,
+   "refit": 488.86486335324304,
+   "lo": 50.0,
+   "hi": 3500.0,
+   "at_bound": false
+  },
+  {
+   "name": "eps1_wi_K",
+   "unit_code": "K",
+   "note": "water-ion eps1 (Novak eq 23)",
+   "published": 280.18,
+   "refit": 395.4162166553642,
+   "lo": -1500.0,
+   "hi": 1500.0,
+   "at_bound": false
+  },
+  {
+   "name": "eps_co2_K",
+   "unit_code": "K",
+   "note": "co2-ion dispersion energy (Novak T8)",
+   "published": 82.58,
+   "refit": 166.50209337892917,
+   "lo": 0.0,
+   "hi": 3000.0,
+   "at_bound": false
+  },
+  {
+   "name": "eps_ch4_K",
+   "unit_code": "K",
+   "note": "ch4-ion dispersion energy (Novak T8)",
+   "published": 86.01,
+   "refit": 81.98451715999755,
+   "lo": 0.0,
+   "hi": 3000.0,
+   "at_bound": false
+  },
+  {
+   "name": "sigma_Ca",
+   "unit_code": "A",
+   "note": "ion segment diameter (Selam T5)",
+   "published": 2.7195,
+   "refit": 2.8940960104868845,
+   "lo": 1.9036499999999998,
+   "hi": 3.8072999999999997,
+   "at_bound": false
+  },
+  {
+   "name": "eps0_wi_Ca",
+   "unit_code": "K",
+   "note": "water-ion eps0 (Novak T3/eq 23)",
+   "published": 1630.9,
+   "refit": 585.649883986377,
+   "lo": 50.0,
+   "hi": 3500.0,
+   "at_bound": false
+  },
+  {
+   "name": "eps1_wi_Ca",
+   "unit_code": "K",
+   "note": "water-ion eps1 (Novak eq 23)",
+   "published": 184.96,
+   "refit": 223.1916767398975,
+   "lo": -1500.0,
+   "hi": 1500.0,
+   "at_bound": false
+  },
+  {
+   "name": "eps_co2_Ca",
+   "unit_code": "K",
+   "note": "co2-ion dispersion energy (Novak T8)",
+   "published": 394.87,
+   "refit": 426.1551161084962,
+   "lo": 0.0,
+   "hi": 3000.0,
+   "at_bound": false
+  },
+  {
+   "name": "eps_ch4_Ca",
+   "unit_code": "K",
+   "note": "ch4-ion dispersion energy (Novak T8)",
+   "published": 519.02,
+   "refit": 617.7407582163153,
+   "lo": 0.0,
+   "hi": 3000.0,
+   "at_bound": false
+  },
+  {
+   "name": "sigma_Mg",
+   "unit_code": "A",
+   "note": "ion segment diameter (Selam T5)",
+   "published": 2.3783,
+   "refit": 2.6619761423727817,
+   "lo": 1.66481,
+   "hi": 3.32962,
+   "at_bound": false
+  },
+  {
+   "name": "eps0_wi_Mg",
+   "unit_code": "K",
+   "note": "water-ion eps0 (Novak T3/eq 23)",
+   "published": 1371.65,
+   "refit": 2772.5419550316506,
+   "lo": 50.0,
+   "hi": 3500.0,
+   "at_bound": false
+  },
+  {
+   "name": "eps1_wi_Mg",
+   "unit_code": "K",
+   "note": "water-ion eps1 (Novak eq 23)",
+   "published": 0.0,
+   "refit": 162.16534480310588,
+   "lo": -1500.0,
+   "hi": 1500.0,
+   "at_bound": false
+  },
+  {
+   "name": "eps_co2_Mg",
+   "unit_code": "K",
+   "note": "co2-ion dispersion energy (Novak T8)",
+   "published": 876.23,
+   "refit": 1162.0945169624447,
+   "lo": 0.0,
+   "hi": 3000.0,
+   "at_bound": false
+  },
+  {
+   "name": "eps_ch4_Mg",
+   "unit_code": "K",
+   "note": "ch4-ion dispersion energy (Novak T8)",
+   "published": 1252.4,
+   "refit": 1518.145454053017,
+   "lo": 0.0,
+   "hi": 3000.0,
+   "at_bound": false
+  },
+  {
+   "name": "sigma_SO4",
+   "unit_code": "A",
+   "note": "ion segment diameter (Selam T5)",
+   "published": 2.7886,
+   "refit": 2.403644387321437,
+   "lo": 1.95202,
+   "hi": 3.90404,
+   "at_bound": false
+  },
+  {
+   "name": "eps0_wi_SO4",
+   "unit_code": "K",
+   "note": "water-ion eps0 (Novak T3/eq 23)",
+   "published": 243.15,
+   "refit": 618.2123045991419,
+   "lo": 50.0,
+   "hi": 3500.0,
+   "at_bound": false
+  },
+  {
+   "name": "eps1_wi_SO4",
+   "unit_code": "K",
+   "note": "water-ion eps1 (Novak eq 23)",
+   "published": -635.6,
+   "refit": -553.7681725017327,
+   "lo": -1500.0,
+   "hi": 1500.0,
+   "at_bound": false
+  },
+  {
+   "name": "eps_co2_SO4",
+   "unit_code": "K",
+   "note": "co2-ion dispersion energy (Novak T8)",
+   "published": 6.23,
+   "refit": 438.49717829434786,
+   "lo": 0.0,
+   "hi": 3000.0,
+   "at_bound": false
+  },
+  {
+   "name": "eps_ch4_SO4",
+   "unit_code": "K",
+   "note": "ch4-ion dispersion energy (Novak T8)",
+   "published": 0.05,
+   "refit": 273.78600995384426,
+   "lo": 0.0,
+   "hi": 3000.0,
+   "at_bound": false
+  },
+  {
+   "name": "Kab_h2o_co2",
+   "unit_code": "A^3",
+   "note": "CO2-water cross bonding volume; printed 57.72 (Novak T2), shipped 577.2 (10x, suspected misprint)",
+   "published": 577.2,
+   "refit": 30.000016993726366,
+   "lo": 30.0,
+   "hi": 1200.0,
+   "at_bound": true
+  },
+  {
+   "name": "kij0_h2o_co2",
+   "unit_code": "-",
+   "note": "CO2-water kij constant term (Novak T2)",
+   "published": -0.006575,
+   "refit": -0.13044902766794664,
+   "lo": -0.5,
+   "hi": 0.3,
+   "at_bound": false
+  }
+ ]
+}

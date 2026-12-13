@@ -1,0 +1,72 @@
+# gas-brine-eos-benchmark -- DENY BY DEFAULT.
+#
+# Nothing is trackable unless it is named below. Adding a new kind of file to
+# this repository is a deliberate act that has to be written into this file
+# first. Check after editing:
+#     git add -A --dry-run          # must list only intended files
+#     git check-ignore -v <path>    # shows which rule decided a path
+
+*
+!*/
+
+# repository metadata (root only)
+!/README.md
+!/LICENSE
+!/CITATION.cff
+!/.zenodo.json
+!/.gitignore
+!/requirements.txt
+!/requirements-saft.txt
+
+# benchmark code and tests
+!/code/bench/**/*.py
+!/code/bench/models/epcsaft/README.md
+!/code/bench/models/ecpa_ours/msecpa/phase4_layout.json
+!/code/bench/controls/srk_water_sym.json
+!/code/tests/*.py
+
+# data: only the files derived from GasBrineBench v1.2.0 (the data files
+# themselves are fetched by code/bench/data/fetch_gbb.py and stay untracked)
+!/code/bench/data/README.md
+!/code/bench/data/GBB_VERSION.txt
+!/code/bench/data/GBB_EXCLUDED_FLAGS.txt
+!/code/bench/data/GBB_RELIABLE.csv
+!/code/bench/data/source_groups.csv
+!/code/bench/data/cv_folds_k10.csv
+
+# assembled results read by the table and figure scripts
+!/code/bench/results/comparison_one.csv
+!/code/bench/results/comparison_one_common.csv
+!/code/bench/results/cost_sweep_summary.csv
+!/code/bench/results/noise_floor_co2_by_brine.csv
+
+# results of the final run
+!/final_results/README.md
+!/final_results/cv_paired_G2.csv
+!/final_results/FINAL_v12/MANIFEST
+!/final_results/FINAL_v12/*.json
+!/final_results/FINAL_v12/*.csv
+!/final_results/FINAL_v12/PUB_one/*.csv
+!/final_results/FINAL_v12/G2_rescore/*/*.csv
+!/final_results/FINAL_v12/rho_capability/*.csv
+
+# figure scripts and their stored model curves
+!/paper/figures/scripts/*.py
+!/paper/figures/data/*.csv
+
+# SI analysis scripts and their stored results
+!/analysis/refitparams/*.py
+!/analysis/refitparams/out/*.json
+!/analysis/refitparams/out/*.csv
+!/analysis/reproduction/*.py
+!/analysis/reproduction/*.csv
+
+# executable paper notebook
+!/notebooks/*.ipynb
+!/notebooks/nbtools.py
+
+# never, even if matched above
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/

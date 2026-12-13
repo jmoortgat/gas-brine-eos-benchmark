@@ -1,0 +1,238 @@
+{
+ "meta": {
+  "model_key": "eprcpa",
+  "entrant": "e_pr_cpa_nb",
+  "fit_file": "final_results/FINAL_v12/refit_e_pr_cpa_nb_G2_warm.json",
+  "n_params": 22,
+  "n_moved": 22,
+  "n_at_bound": 0,
+  "n_rows_fit": 2603,
+  "nfev": 169,
+  "objective_published": 40.53275884322387,
+  "objective_refit": 20.15831033525842,
+  "start": "warm",
+  "published_column": "published values"
+ },
+ "parameters": [
+  {
+   "name": "Na.m",
+   "unit_code": "",
+   "note": "",
+   "published": -1.5684,
+   "refit": -1.5755846148354826,
+   "lo": -5.0,
+   "hi": 2.0,
+   "at_bound": false
+  },
+  {
+   "name": "Na.a0",
+   "unit_code": "Pa.m6/mol2",
+   "note": "",
+   "published": 1.15236,
+   "refit": 1.1081958196619597,
+   "lo": 0.05,
+   "hi": 5.0,
+   "at_bound": false
+  },
+  {
+   "name": "Na.sigma_A",
+   "unit_code": "Angstrom",
+   "note": "",
+   "published": 1.0945,
+   "refit": 2.560575237804827,
+   "lo": 0.5,
+   "hi": 6.0,
+   "at_bound": false
+  },
+  {
+   "name": "Cl.m",
+   "unit_code": "",
+   "note": "",
+   "published": 0.2489,
+   "refit": -0.6411424968487114,
+   "lo": -3.0,
+   "hi": 3.0,
+   "at_bound": false
+  },
+  {
+   "name": "Cl.a0",
+   "unit_code": "Pa.m6/mol2",
+   "note": "",
+   "published": 0.93705,
+   "refit": 0.7708080078733544,
+   "lo": 0.05,
+   "hi": 5.0,
+   "at_bound": false
+  },
+  {
+   "name": "Cl.sigma_A",
+   "unit_code": "Angstrom",
+   "note": "",
+   "published": 3.6391,
+   "refit": 4.143664182791949,
+   "lo": 0.5,
+   "hi": 6.0,
+   "at_bound": false
+  },
+  {
+   "name": "kij.co2_Na.slope",
+   "unit_code": "1/(mol/kgw)",
+   "note": "",
+   "published": -0.563937723,
+   "refit": -0.31245622692878783,
+   "lo": -3.127875446,
+   "hi": 2.0,
+   "at_bound": false
+  },
+  {
+   "name": "kij.co2_Na.intercept",
+   "unit_code": "",
+   "note": "",
+   "published": -4.352740149,
+   "refit": -2.975618530543234,
+   "lo": -10.705480298,
+   "hi": 2.0,
+   "at_bound": false
+  },
+  {
+   "name": "kij.co2_Cl.slope",
+   "unit_code": "1/(mol/kgw)",
+   "note": "",
+   "published": 0.347571193,
+   "refit": 0.2832881148600155,
+   "lo": -2.0,
+   "hi": 2.6951423859999997,
+   "at_bound": false
+  },
+  {
+   "name": "kij.co2_Cl.intercept",
+   "unit_code": "",
+   "note": "",
+   "published": 4.762185508,
+   "refit": 4.00971748197795,
+   "lo": -2.0,
+   "hi": 11.524371016,
+   "at_bound": false
+  },
+  {
+   "name": "kij.h2_Na.slope",
+   "unit_code": "1/(mol/kgw)",
+   "note": "",
+   "published": -1.58,
+   "refit": -1.060734065928485,
+   "lo": -5.16,
+   "hi": 2.0,
+   "at_bound": false
+  },
+  {
+   "name": "kij.h2_Na.intercept",
+   "unit_code": "",
+   "note": "",
+   "published": -5.7,
+   "refit": -2.24727971286144,
+   "lo": -13.4,
+   "hi": 2.0,
+   "at_bound": false
+  },
+  {
+   "name": "kij.h2_Cl.slope",
+   "unit_code": "1/(mol/kgw)",
+   "note": "",
+   "published": 0.96,
+   "refit": 1.0981067457609233,
+   "lo": -2.0,
+   "hi": 3.92,
+   "at_bound": false
+  },
+  {
+   "name": "kij.h2_Cl.intercept",
+   "unit_code": "",
+   "note": "",
+   "published": 4.87,
+   "refit": 3.138058480424121,
+   "lo": -2.0,
+   "hi": 11.74,
+   "at_bound": false
+  },
+  {
+   "name": "kij.o2_Na.slope",
+   "unit_code": "1/(mol/kgw)",
+   "note": "",
+   "published": -1.49034322,
+   "refit": -0.4430109836428153,
+   "lo": -4.9806864399999995,
+   "hi": 2.0,
+   "at_bound": false
+  },
+  {
+   "name": "kij.o2_Na.intercept",
+   "unit_code": "",
+   "note": "",
+   "published": 0.10603754,
+   "refit": 1.7114075131275546,
+   "lo": -2.0,
+   "hi": 2.21207508,
+   "at_bound": false
+  },
+  {
+   "name": "kij.o2_Cl.slope",
+   "unit_code": "1/(mol/kgw)",
+   "note": "",
+   "published": 1.286649425,
+   "refit": 0.45975913110741695,
+   "lo": -2.0,
+   "hi": 4.5732988500000005,
+   "at_bound": false
+  },
+  {
+   "name": "kij.o2_Cl.intercept",
+   "unit_code": "",
+   "note": "",
+   "published": -0.62173576,
+   "refit": -1.3786474860069788,
+   "lo": -3.24347152,
+   "hi": 2.0,
+   "at_bound": false
+  },
+  {
+   "name": "kij.ch4_Na.slope",
+   "unit_code": "1/(mol/kgw)",
+   "note": "",
+   "published": -0.93612817,
+   "refit": -1.9133529070443003,
+   "lo": -3.87225634,
+   "hi": 2.0,
+   "at_bound": false
+  },
+  {
+   "name": "kij.ch4_Na.intercept",
+   "unit_code": "",
+   "note": "",
+   "published": -2.78121097,
+   "refit": -2.248350292840149,
+   "lo": -7.56242194,
+   "hi": 2.0,
+   "at_bound": false
+  },
+  {
+   "name": "kij.ch4_Cl.slope",
+   "unit_code": "1/(mol/kgw)",
+   "note": "",
+   "published": 0.66659884,
+   "refit": 2.1568409222149407,
+   "lo": -2.0,
+   "hi": 3.3331976799999996,
+   "at_bound": false
+  },
+  {
+   "name": "kij.ch4_Cl.intercept",
+   "unit_code": "",
+   "note": "",
+   "published": 2.46759704,
+   "refit": 3.144649488253539,
+   "lo": -2.0,
+   "hi": 6.935194079999999,
+   "at_bound": false
+  }
+ ]
+}

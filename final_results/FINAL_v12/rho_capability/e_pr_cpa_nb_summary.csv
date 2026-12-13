@@ -1,0 +1,176 @@
+model,engine,params_hash,slice,property,gas,salts,source,dev_kind,N,aad,bias,worst,n_failed,n_unsupported,n_absent,t_med_s
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,ALGHAFRI(2012) / EXP_CaCl_T283K.txt,rel%,0,,,,0,8,0,1.4795223250985146e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,ALGHAFRI(2012) / EXP_CaCl_T298K.txt,rel%,0,,,,0,24,0,1.4579854905605316e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,ALGHAFRI(2012) / EXP_CaCl_T323K.txt,rel%,0,,,,0,24,0,1.4579854905605316e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,ALGHAFRI(2012) / EXP_CaCl_T348K.txt,rel%,0,,,,0,24,0,1.4579854905605316e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,ALGHAFRI(2012) / EXP_CaCl_T373K.txt,rel%,0,,,,0,24,0,1.4170072972774506e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,ALGHAFRI(2012) / EXP_CaCl_T398K.txt,rel%,0,,,,0,24,0,1.4170072972774506e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,ALGHAFRI(2012) / EXP_CaCl_T423K.txt,rel%,0,,,,0,24,0,1.4170072972774506e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,ALGHAFRI(2012) / EXP_CaCl_T448K.txt,rel%,0,,,,0,24,0,1.4170072972774506e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,ALGHAFRI(2012) / EXP_CaCl_T473K.txt,rel%,0,,,,0,21,0,1.4579854905605316e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,CROVETTO(1993),rel%,0,,,,0,77,0,1.6670674085617065e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,ELLIS(1967),rel%,0,,,,0,30,0,1.500011421740055e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,GATES(1985),rel%,0,,,,0,39,0,1.6669509932398796e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,GATES(1989),rel%,0,,,,0,256,0,1.6670674085617065e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,KUMAR(1986),rel%,0,,,,0,63,0,1.6670674085617065e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,OAKES(1990),rel%,0,,,,0,38,0,1.625041477382183e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,OAKES(1995),rel%,0,,,,0,131,0,1.6669509932398796e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,ROMANKIW(1983),rel%,0,,,,0,64,0,1.6669509932398796e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,SALUJA(1987),rel%,0,,,,0,33,0,1.7079291865229607e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,SALUJA(1995),rel%,0,,,,0,24,0,1.2919772416353226e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca,ZEZIN(2014b),rel%,0,,,,0,96,0,1.625041477382183e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Ca+Mg,SALUJA(1995),rel%,0,,,,0,72,0,1.250067725777626e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+K,ALGHAFRI(2012) / EXP_KCl_T298K.txt,rel%,0,,,,0,24,0,1.374981366097927e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+K,ALGHAFRI(2012) / EXP_KCl_T323K.txt,rel%,0,,,,0,24,0,1.375097781419754e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+K,ALGHAFRI(2012) / EXP_KCl_T348K.txt,rel%,0,,,,0,24,0,1.374981366097927e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+K,ALGHAFRI(2012) / EXP_KCl_T373K.txt,rel%,0,,,,0,24,0,1.374981366097927e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+K,ALGHAFRI(2012) / EXP_KCl_T398K.txt,rel%,0,,,,0,24,0,1.374981366097927e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+K,ALGHAFRI(2012) / EXP_KCl_T423K.txt,rel%,0,,,,0,24,0,1.374981366097927e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+K,ALGHAFRI(2012) / EXP_KCl_T448K.txt,rel%,0,,,,0,24,0,1.375097781419754e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+K,ALGHAFRI(2012) / EXP_KCl_T473K.txt,rel%,0,,,,0,21,0,1.374981366097927e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+K,CROVETTO(1993),rel%,0,,,,0,39,0,1.583946868777275e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+K,GATES(1985),rel%,0,,,,0,35,0,1.5830155462026596e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+K,ROMANKIW(1983),rel%,0,,,,0,45,0,1.6249250620603561e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Mg,ALGHAFRI(2012) / EXP_MgCl_T283K.txt,rel%,0,,,,0,16,0,1.500011421740055e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Mg,ALGHAFRI(2012) / EXP_MgCl_T298K.txt,rel%,0,,,,0,24,0,1.5409896150231361e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Mg,ALGHAFRI(2012) / EXP_MgCl_T323K.txt,rel%,0,,,,0,24,0,1.5415134839713573e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Mg,ALGHAFRI(2012) / EXP_MgCl_T348K.txt,rel%,0,,,,0,24,0,1.500011421740055e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Mg,ALGHAFRI(2012) / EXP_MgCl_T373K.txt,rel%,0,,,,0,24,0,1.500011421740055e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Mg,ALGHAFRI(2012) / EXP_MgCl_T398K.txt,rel%,0,,,,0,24,0,1.541106030344963e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Mg,ALGHAFRI(2012) / EXP_MgCl_T423K.txt,rel%,0,,,,0,24,0,1.5409896150231361e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Mg,ALGHAFRI(2012) / EXP_MgCl_T448K.txt,rel%,0,,,,0,23,0,1.5409896150231361e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Mg,ALGHAFRI(2012) / EXP_MgCl_T473K.txt,rel%,0,,,,0,21,0,1.5409896150231361e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Mg,ELLIS(1967),rel%,0,,,,0,24,0,1.6249250620603561e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Mg,GATES(1985),rel%,0,,,,0,34,0,1.7919810488820076e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Mg,ROMANKIW(1983),rel%,0,,,,0,30,0,1.750071533024311e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Mg,SALUJA(1987),rel%,0,,,,0,20,0,1.7915153875946999e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Mg,SALUJA(1995),rel%,0,,,,0,28,0,1.333013642579317e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Mg,SURDO(1982),rel%,0,,,,0,143,0,1.6669509932398796e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Cl+Mg,ZEZIN(2014b),rel%,0,,,,0,107,0,1.7499551177024841e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Mg+SO4,PHUTELA(1986),rel%,0,,,,0,61,0,1.750071533024311e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Mg+SO4,SURDO(1982),rel%,0,,,,0,113,0,1.625041477382183e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,ALGHAFRI(2012) / EXP_NaCl_T298K.txt,rel%,24,5.558114260968562,5.558114260968562,9.777608479940364,0,0,0,0.0009916455019265413
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,ALGHAFRI(2012) / EXP_NaCl_T323K.txt,rel%,24,5.6796392324346145,5.6796392324346145,10.396223698593452,0,0,0,0.000994541507679969
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,ALGHAFRI(2012) / EXP_NaCl_T348K.txt,rel%,24,5.987686010054358,5.987686010054358,11.17270025344167,0,0,0,0.0009598124888725579
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,ALGHAFRI(2012) / EXP_NaCl_T373K.txt,rel%,24,6.457788543033182,6.457788543033182,12.092135018449046,0,0,0,0.0009318965021520853
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,ALGHAFRI(2012) / EXP_NaCl_T398K.txt,rel%,24,7.092696408582711,7.092696408582711,13.181870419610204,0,0,0,0.0008041874971240759
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,ALGHAFRI(2012) / EXP_NaCl_T423K.txt,rel%,24,7.891040313417979,7.891040313417979,14.452628187344766,0,0,0,0.0008042704430408776
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,ALGHAFRI(2012) / EXP_NaCl_T448K.txt,rel%,24,8.887388105335,8.887388105335,15.924618617117664,0,0,0,0.0008026669966056943
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,ALGHAFRI(2012) / EXP_NaCl_T473K.txt,rel%,21,9.933644195491908,9.933644195491908,17.25444650913623,0,0,0,0.0009432499064132571
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,CROVETTO(1993),rel%,46,22.610769399457162,22.610769399457162,27.81730827613048,0,0,0,0.0009787289891391993
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,GATES(1985),rel%,40,2.9401953419658797,2.9401953419658797,8.425120841750957,0,0,0,0.001102770445868373
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,GRANTTAYLOR(1981),rel%,68,7.011626965052563,6.977673373000165,25.127770715719326,0,0,0,0.0011509169708006084
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,MAJER(1988),rel%,415,4.21640109871251,3.8804483433522354,26.558480511138377,0,0,0,0.0009575000731274486
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,MOHAMMADI(2025),rel%,14,7.151214824124269,7.151214824124269,7.626098573641733,0,0,0,0.0011332290014252067
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,OAKES(1990),rel%,23,4.658616269804358,4.658616269804358,9.846018604396253,0,0,0,0.0012322919210419059
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,ROGERS(1982),rel%,48,4.271845989059895,3.9852320985100356,14.137229272786891,0,0,0,0.0009618959738872945
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,ROMANKIW(1983),rel%,40,7.1523355479685975,7.1523355479685975,10.422401817366035,0,0,0,0.0012503750040195882
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,SALUJA(1995),rel%,36,3.1052516033973614,3.0029145921335805,11.964353162812197,0,0,0,0.0007678334368392825
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,SONG(2013),rel%,100,5.060428271101403,5.060428271101403,9.451301729773713,0,0,0,0.0012059579603374004
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,SURDO(1982),rel%,46,5.933539586015809,5.933539586015809,10.179299531408697,0,0,0,0.0011399585055187345
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl,ZEZIN(2014),rel%,110,4.839808801096612,4.685147923710761,15.79533868670331,0,0,0,0.001092853955924511
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl+Ca,MOHAMMADI(2025),rel%,0,,,,0,12,0,1.7085112631320953e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl+Ca,OAKES(1990),rel%,0,,,,0,110,0,1.6660196706652641e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl+Ca,SALUJA(1995),rel%,0,,,,0,72,0,1.250067725777626e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl+Ca,ZEZIN(2014b),rel%,0,,,,0,673,0,1.625041477382183e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl+K,ZEZIN(2014),rel%,0,,,,0,630,0,1.584063284099102e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl+Mg,SALUJA(1995),rel%,0,,,,0,72,0,1.334003172814846e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl+Mg,ZEZIN(2014b),rel%,0,,,,0,463,0,1.7499551177024841e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+Cl+SO4,ZEZIN(2015),rel%,0,,,,0,299,0,1.8329592421650887e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+SO4,ALGHAFRI(2013) / EXP_NaSO_T298K.txt,rel%,0,,,,0,16,0,1.5835394151508808e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+SO4,ALGHAFRI(2013) / EXP_NaSO_T323K.txt,rel%,0,,,,0,16,0,1.5830155462026596e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+SO4,ALGHAFRI(2013) / EXP_NaSO_T348K.txt,rel%,0,,,,0,16,0,1.6249250620603561e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+SO4,ALGHAFRI(2013) / EXP_NaSO_T373K.txt,rel%,0,,,,0,16,0,1.5830155462026596e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+SO4,ALGHAFRI(2013) / EXP_NaSO_T398K.txt,rel%,0,,,,0,16,0,1.583946868777275e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+SO4,ALGHAFRI(2013) / EXP_NaSO_T423K.txt,rel%,0,,,,0,16,0,1.5835394151508808e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+SO4,ALGHAFRI(2013) / EXP_NaSO_T448K.txt,rel%,0,,,,0,16,0,1.583946868777275e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+SO4,ALGHAFRI(2013) / EXP_NaSO_T473K.txt,rel%,0,,,,0,14,0,1.604494173079729e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+SO4,PHUTELA(1986),rel%,0,,,,0,108,0,1.8330756574869156e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+SO4,SURDO(1982),rel%,0,,,,0,65,0,1.708976924419403e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,Na+SO4,ZEZIN(2015),rel%,0,,,,0,98,0,1.8329592421650887e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,,none,SONG(2014b),rel%,85,0.9964785275700918,0.08490513935503032,2.0982364881726907,0,0,0,0.0008540000999346375
+e_pr_cpa_nb,python,be8e791e47bf,all,rho,ALL,ALL,ALL,rel%,1260,5.508311787785882,5.306988556518667,27.81730827613048,0,4920,0,1.7079291865229607e-06
+e_pr_cpa_nb,python,be8e791e47bf,all,ALL,ALL,ALL,ALL,mixed,1260,,,,0,4920,0,1.7079291865229607e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Ca,ALGHAFRI(2012) / EXP_CaCl_T298K.txt,rel%,0,,,,0,16,0,1.4579854905605316e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Ca,ALGHAFRI(2012) / EXP_CaCl_T323K.txt,rel%,0,,,,0,16,0,1.4579854905605316e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Ca,ALGHAFRI(2012) / EXP_CaCl_T348K.txt,rel%,0,,,,0,16,0,1.4579854905605316e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Ca,ALGHAFRI(2012) / EXP_CaCl_T373K.txt,rel%,0,,,,0,16,0,1.4170072972774506e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Ca,ALGHAFRI(2012) / EXP_CaCl_T398K.txt,rel%,0,,,,0,16,0,1.4170072972774506e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Ca,ALGHAFRI(2012) / EXP_CaCl_T423K.txt,rel%,0,,,,0,16,0,1.4170072972774506e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Ca,ALGHAFRI(2012) / EXP_CaCl_T448K.txt,rel%,0,,,,0,16,0,1.4170072972774506e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Ca,ALGHAFRI(2012) / EXP_CaCl_T473K.txt,rel%,0,,,,0,14,0,1.4579854905605316e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Ca,CROVETTO(1993),rel%,0,,,,0,28,0,1.6670674085617065e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Ca,GATES(1985),rel%,0,,,,0,15,0,1.6669509932398796e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Ca,GATES(1989),rel%,0,,,,0,93,0,1.6670674085617065e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Ca,KUMAR(1986),rel%,0,,,,0,49,0,1.6670674085617065e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Ca,OAKES(1990),rel%,0,,,,0,24,0,1.625041477382183e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Ca,OAKES(1995),rel%,0,,,,0,74,0,1.6669509932398796e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Ca,ROMANKIW(1983),rel%,0,,,,0,50,0,1.6669509932398796e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Ca,SALUJA(1995),rel%,0,,,,0,24,0,1.2919772416353226e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Ca,ZEZIN(2014b),rel%,0,,,,0,24,0,1.6249832697212696e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Ca+Mg,SALUJA(1995),rel%,0,,,,0,36,0,1.2500095181167126e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+K,ALGHAFRI(2012) / EXP_KCl_T298K.txt,rel%,0,,,,0,16,0,1.374981366097927e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+K,ALGHAFRI(2012) / EXP_KCl_T323K.txt,rel%,0,,,,0,16,0,1.374981366097927e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+K,ALGHAFRI(2012) / EXP_KCl_T348K.txt,rel%,0,,,,0,16,0,1.3750395737588406e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+K,ALGHAFRI(2012) / EXP_KCl_T373K.txt,rel%,0,,,,0,16,0,1.374981366097927e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+K,ALGHAFRI(2012) / EXP_KCl_T398K.txt,rel%,0,,,,0,16,0,1.395528670400381e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+K,ALGHAFRI(2012) / EXP_KCl_T423K.txt,rel%,0,,,,0,16,0,1.374981366097927e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+K,ALGHAFRI(2012) / EXP_KCl_T448K.txt,rel%,0,,,,0,16,0,1.4170072972774506e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+K,ALGHAFRI(2012) / EXP_KCl_T473K.txt,rel%,0,,,,0,14,0,1.374981366097927e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+K,CROVETTO(1993),rel%,0,,,,0,15,0,1.5830155462026596e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+K,GATES(1985),rel%,0,,,,0,10,0,1.5834812074899673e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+K,ROMANKIW(1983),rel%,0,,,,0,30,0,1.604494173079729e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Mg,ALGHAFRI(2012) / EXP_MgCl_T283K.txt,rel%,0,,,,0,8,0,1.500011421740055e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Mg,ALGHAFRI(2012) / EXP_MgCl_T298K.txt,rel%,0,,,,0,16,0,1.5414552763104439e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Mg,ALGHAFRI(2012) / EXP_MgCl_T323K.txt,rel%,0,,,,0,16,0,1.5415134839713573e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Mg,ALGHAFRI(2012) / EXP_MgCl_T348K.txt,rel%,0,,,,0,16,0,1.500011421740055e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Mg,ALGHAFRI(2012) / EXP_MgCl_T373K.txt,rel%,0,,,,0,16,0,1.500011421740055e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Mg,ALGHAFRI(2012) / EXP_MgCl_T398K.txt,rel%,0,,,,0,16,0,1.541106030344963e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Mg,ALGHAFRI(2012) / EXP_MgCl_T423K.txt,rel%,0,,,,0,16,0,1.5409896150231361e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Mg,ALGHAFRI(2012) / EXP_MgCl_T448K.txt,rel%,0,,,,0,16,0,1.5414552763104439e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Mg,ALGHAFRI(2012) / EXP_MgCl_T473K.txt,rel%,0,,,,0,14,0,1.5410478226840496e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Mg,GATES(1985),rel%,0,,,,0,9,0,1.7919810488820076e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Mg,ROMANKIW(1983),rel%,0,,,,0,20,0,1.7705024220049381e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Mg,SALUJA(1995),rel%,0,,,,0,16,0,1.3335375115275383e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Mg,SURDO(1982),rel%,0,,,,0,56,0,1.6670674085617065e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Cl+Mg,ZEZIN(2014b),rel%,0,,,,0,23,0,1.7499551177024841e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Mg+SO4,SURDO(1982),rel%,0,,,,0,13,0,1.6660196706652641e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,ALGHAFRI(2012) / EXP_NaCl_T298K.txt,rel%,16,7.2735971644421475,7.2735971644421475,9.777608479940364,0,0,0,0.000983458012342453
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,ALGHAFRI(2012) / EXP_NaCl_T323K.txt,rel%,16,7.64490545138143,7.64490545138143,10.396223698593452,0,0,0,0.0009889999637380242
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,ALGHAFRI(2012) / EXP_NaCl_T348K.txt,rel%,16,8.17766435488662,8.17766435488662,11.17270025344167,0,0,0,0.0009720619418658316
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,ALGHAFRI(2012) / EXP_NaCl_T373K.txt,rel%,16,8.861077056819507,8.861077056819507,12.092135018449046,0,0,0,0.000954311981331557
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,ALGHAFRI(2012) / EXP_NaCl_T398K.txt,rel%,16,9.701961000036732,9.701961000036732,13.181870419610204,0,0,0,0.0008138755219988525
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,ALGHAFRI(2012) / EXP_NaCl_T423K.txt,rel%,16,10.70689410706083,10.70689410706083,14.452628187344766,0,0,0,0.0008145414758473635
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,ALGHAFRI(2012) / EXP_NaCl_T448K.txt,rel%,16,11.9130105174979,11.9130105174979,15.924618617117664,0,0,0,0.0008164999890141189
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,ALGHAFRI(2012) / EXP_NaCl_T473K.txt,rel%,14,13.134060157885965,13.134060157885965,17.25444650913623,0,0,0,0.0009562915074639022
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,CROVETTO(1993),rel%,18,27.704842764994705,27.704842764994705,27.81730827613048,0,0,0,0.0010924164671450853
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,GATES(1985),rel%,10,6.683467318993374,6.683467318993374,8.425120841750957,0,0,0,0.0011746460222639143
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,GRANTTAYLOR(1981),rel%,20,12.053376586698363,12.053376586698363,25.127770715719326,0,0,0,0.001139500003773719
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,MAJER(1988),rel%,135,9.578840813280213,9.578840813280213,26.558480511138377,0,0,0,0.0010895839659497142
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,MOHAMMADI(2025),rel%,14,7.151214824124269,7.151214824124269,7.626098573641733,0,0,0,0.0011332290014252067
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,OAKES(1990),rel%,13,6.7046978819254965,6.7046978819254965,9.846018604396253,0,0,0,0.0012012500083073974
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,ROGERS(1982),rel%,18,9.136656350908176,9.136656350908176,14.137229272786891,0,0,0,0.0009729999583214521
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,ROMANKIW(1983),rel%,35,7.866621989865166,7.866621989865166,10.422401817366035,0,0,0,0.0012557499576359987
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,SALUJA(1995),rel%,8,9.148275527241044,9.148275527241044,11.964353162812197,0,0,0,0.0008406039560213685
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,SONG(2013),rel%,75,6.192437963638114,6.192437963638114,9.451301729773713,0,0,0,0.0013391670072451234
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,SURDO(1982),rel%,32,7.507807085154807,7.507807085154807,10.179299531408697,0,0,0,0.0011243954650126398
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl,ZEZIN(2014),rel%,44,9.525104986597169,9.525104986597169,15.79533868670331,0,0,0,0.00112662446917966
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl+Ca,MOHAMMADI(2025),rel%,0,,,,0,12,0,1.7085112631320953e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl+Ca,OAKES(1990),rel%,0,,,,0,58,0,1.6669509932398796e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl+Ca,SALUJA(1995),rel%,0,,,,0,60,0,1.250067725777626e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl+Ca,ZEZIN(2014b),rel%,0,,,,0,300,0,1.625041477382183e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl+K,ZEZIN(2014),rel%,0,,,,0,355,0,1.6249250620603561e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl+Mg,SALUJA(1995),rel%,0,,,,0,56,0,1.334003172814846e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl+Mg,ZEZIN(2014b),rel%,0,,,,0,236,0,1.7499551177024841e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+Cl+SO4,ZEZIN(2015),rel%,0,,,,0,120,0,1.8329592421650887e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+SO4,ALGHAFRI(2013) / EXP_NaSO_T298K.txt,rel%,0,,,,0,8,0,1.5835394151508808e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+SO4,ALGHAFRI(2013) / EXP_NaSO_T323K.txt,rel%,0,,,,0,8,0,1.584063284099102e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+SO4,ALGHAFRI(2013) / EXP_NaSO_T348K.txt,rel%,0,,,,0,8,0,1.5830155462026596e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+SO4,ALGHAFRI(2013) / EXP_NaSO_T373K.txt,rel%,0,,,,0,8,0,1.5830155462026596e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+SO4,ALGHAFRI(2013) / EXP_NaSO_T398K.txt,rel%,0,,,,0,8,0,1.5840050764381886e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+SO4,ALGHAFRI(2013) / EXP_NaSO_T423K.txt,rel%,0,,,,0,8,0,1.5830155462026596e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+SO4,ALGHAFRI(2013) / EXP_NaSO_T448K.txt,rel%,0,,,,0,8,0,1.6045523807406425e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+SO4,ALGHAFRI(2013) / EXP_NaSO_T473K.txt,rel%,0,,,,0,7,0,1.583946868777275e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,,Na+SO4,SURDO(1982),rel%,0,,,,0,8,0,1.6874982975423336e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,rho,ALL,ALL,ALL,rel%,548,9.372479275039154,9.372479275039154,27.81730827613048,0,2263,0,1.6669509932398796e-06
+e_pr_cpa_nb,python,be8e791e47bf,high_m,ALL,ALL,ALL,ALL,mixed,548,,,,0,2263,0,1.6669509932398796e-06

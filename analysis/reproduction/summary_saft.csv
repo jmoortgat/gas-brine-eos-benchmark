@@ -1,0 +1,6 @@
+model,check,quantity,source,locator,basis,dev_kind,n_published,n_evaluated,T_min,T_max,m_min,m_max,mean_abs_dev,median_abs_dev,max_abs_dev,mean_dev
+ePC-SAFT,H20_CO2_crit_T,CO2 critical temperature [K],Held2020,"text, p. 5772",model values,abs,1,1,310.227,310.227,0.0,0.0,0.0497989352089121,0.0497989352089121,0.0497989352089121,0.0497989352089121
+ePC-SAFT,H20_CO2_crit_P,CO2 critical pressure [bar],Held2020,"text, p. 5772",model values,abs,1,1,310.227,310.227,0.0,0.0,0.050871648325625074,0.050871648325625074,0.050871648325625074,-0.050871648325625074
+ePC-SAFT,H20_F1-2_xCO2,CO2 mole fraction in water,Held2020,Figures 1-2,figure reading,rel%,3,3,323.15,373.15,0.0,0.0,0.650434032598964,0.6195102116861473,1.0150735766492835,-0.650434032598964
+eSAFT-VR Mie,N21_T12_xCH4_true,1e4 x_CH4 (ions as species),Novak2021,Table 12,model values,rel%,11,11,298.15,298.15,1.25,6.0,0.08027703404598352,0.04864192213303031,0.17853406381773684,-0.023218424958353964
+eSAFT-VR Mie,N21_T12_xCH4_saltfree,1e4 x_CH4 (salt-free),Novak2021,Table 12,model values,rel%,11,11,298.15,298.15,1.25,6.0,6.357548577568468,7.239898494987429,10.754200490924504,6.357548577568468

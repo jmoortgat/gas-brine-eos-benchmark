@@ -1,0 +1,15 @@
+# Main interpreter (Python >= 3.11): Duan, Spycher-Pruess, Soreide-Whitson, e-PR-CPA,
+# the ms-eCPA entrants, scoring, re-fitting, tables, figures and the notebook.
+# Versions used for Paper V: Python 3.11.8, numpy 1.26.4, scipy 1.11.4, pandas 2.1.4,
+# pyarrow 14.0.2, matplotlib 3.8.0, numba 0.59.0.
+numpy>=1.24,<2
+scipy>=1.10
+pandas>=2.0
+pyarrow>=14
+matplotlib>=3.7
+numba>=0.59
+pillow
+pytest>=7
+jupyter
+# ms-eCPA kernel (ms-eCPA, ms-eCPA+, ms-eCPA+(PR)): install separately, see README
+# (CPA_and_eCPA_flash at commit 64453ec4e4ec7001618995a127615fbfac085acf).

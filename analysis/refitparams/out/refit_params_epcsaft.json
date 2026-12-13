@@ -1,0 +1,138 @@
+{
+ "meta": {
+  "model_key": "epcsaft",
+  "entrant": "epcsaft",
+  "fit_file": "final_results/FINAL_v12/refit_epcsaft_G2_warm.json",
+  "n_params": 12,
+  "n_moved": 12,
+  "n_at_bound": 0,
+  "n_rows_fit": 2786,
+  "nfev": 217,
+  "objective_published": 53.000658805205255,
+  "objective_refit": 51.65548816034789,
+  "start": "warm",
+  "published_column": "published values"
+ },
+ "parameters": [
+  {
+   "name": "kco2_w.a",
+   "unit_code": "-",
+   "note": "kij at 298.15 K",
+   "published": 0.0122,
+   "refit": 0.01518552883040969,
+   "lo": -1.0,
+   "hi": 1.2,
+   "at_bound": false
+  },
+  {
+   "name": "kco2_w.T",
+   "unit_code": "1/K",
+   "note": "d kij / dT",
+   "published": 0.0003016,
+   "refit": 0.00027137645989512224,
+   "lo": -0.02,
+   "hi": 0.02,
+   "at_bound": false
+  },
+  {
+   "name": "kco2_Na.a",
+   "unit_code": "-",
+   "note": "kij at 298.15 K",
+   "published": 0.178,
+   "refit": 0.05472145151180552,
+   "lo": -1.0,
+   "hi": 1.2,
+   "at_bound": false
+  },
+  {
+   "name": "kco2_Na.T",
+   "unit_code": "1/K",
+   "note": "d kij / dT",
+   "published": -0.005642,
+   "refit": -0.0003879886552844436,
+   "lo": -0.02,
+   "hi": 0.02,
+   "at_bound": false
+  },
+  {
+   "name": "kco2_Cl.a",
+   "unit_code": "-",
+   "note": "kij at 298.15 K",
+   "published": 0.699,
+   "refit": 0.7720550193001321,
+   "lo": -1.0,
+   "hi": 1.2,
+   "at_bound": false
+  },
+  {
+   "name": "kco2_Cl.T",
+   "unit_code": "1/K",
+   "note": "d kij / dT",
+   "published": -0.00675,
+   "refit": -0.009788578433128744,
+   "lo": -0.02,
+   "hi": 0.02,
+   "at_bound": false
+  },
+  {
+   "name": "kco2_K.a",
+   "unit_code": "-",
+   "note": "kij at 298.15 K",
+   "published": 0.297,
+   "refit": 0.15926264890846542,
+   "lo": -1.0,
+   "hi": 1.2,
+   "at_bound": false
+  },
+  {
+   "name": "kco2_K.T",
+   "unit_code": "1/K",
+   "note": "d kij / dT",
+   "published": 0.00221,
+   "refit": 0.0063623329168303044,
+   "lo": -0.02,
+   "hi": 0.02,
+   "at_bound": false
+  },
+  {
+   "name": "kco2_Ca.a",
+   "unit_code": "-",
+   "note": "kij at 298.15 K",
+   "published": -0.199,
+   "refit": -0.18970886102706208,
+   "lo": -1.0,
+   "hi": 1.2,
+   "at_bound": false
+  },
+  {
+   "name": "kco2_Ca.T",
+   "unit_code": "1/K",
+   "note": "d kij / dT",
+   "published": 0.007503,
+   "refit": 0.009826518624357298,
+   "lo": -0.02,
+   "hi": 0.02,
+   "at_bound": false
+  },
+  {
+   "name": "kco2_Mg.a",
+   "unit_code": "-",
+   "note": "kij at 298.15 K",
+   "published": -0.619,
+   "refit": -0.62526128297355,
+   "lo": -1.0,
+   "hi": 1.2,
+   "at_bound": false
+  },
+  {
+   "name": "kco2_Mg.T",
+   "unit_code": "1/K",
+   "note": "d kij / dT",
+   "published": 0.005691,
+   "refit": 0.007218742863006913,
+   "lo": -0.02,
+   "hi": 0.02,
+   "at_bound": false
+  }
+ ]
+}

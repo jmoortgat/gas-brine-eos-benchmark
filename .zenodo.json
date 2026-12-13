@@ -1,0 +1,32 @@
+{
+  "title": "gas-brine-eos-benchmark: code and results of a benchmark of eight thermodynamic models for gas-brine phase equilibria",
+  "description": "<p>Code and results of the benchmark of eight thermodynamic models for gas-brine phase equilibria in Fuel 2026, article 142685 (doi:10.1016/j.fuel.2026.142685). The repository contains the implementations of the Duan-Sun/Duan-Mao correlations, the Spycher-Pruess model, three Soreide-Whitson models (SW-92, SW-C19, SW-L22), e-PR-CPA, ePC-SAFT and eSAFT-VR Mie, the adapters of ms-eCPA, ms-eCPA+ and ms-eCPA+(PR), the scoring, re-optimization and cross-validation code, the re-fitted parameter sets, the per-data-point scores of the final run, the scripts that generate every table and figure of the article and its Supporting Information, and an executable notebook of the article. The ms-eCPA kernel is installed from CPA_and_eCPA_flash. Experimental data: GasBrineBench v1.2.0 (doi:10.5281/zenodo.23243932).</p>",
+  "creators": [
+    {
+      "name": "Moortgat, Joachim",
+      "affiliation": "School of Earth Sciences, The Ohio State University",
+      "orcid": "0000-0002-0259-3597"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "version": "1.0.0",
+  "keywords": [
+    "thermodynamics",
+    "equation of state",
+    "phase equilibrium",
+    "gas solubility",
+    "brine",
+    "electrolytes",
+    "CO2 storage",
+    "hydrogen storage",
+    "benchmark",
+    "Python"
+  ],
+  "related_identifiers": [
+    {"identifier": "10.1016/j.fuel.2026.142685", "relation": "isSupplementTo", "resource_type": "publication-article", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.23243932", "relation": "requires", "resource_type": "dataset", "scheme": "doi"},
+    {"identifier": "https://github.com/jmoortgat/CPA_and_eCPA_flash", "relation": "requires", "resource_type": "software", "scheme": "url"}
+  ]
+}

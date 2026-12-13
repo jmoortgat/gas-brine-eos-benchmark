@@ -1,0 +1,10 @@
+GasBrineBench v1.2.0 (git tag v1.2.0 = a2ed9a7bb1ba5dd9f3dd2366c93d845de5c38c03, https://github.com/jmoortgat/GasBrineBench; Zenodo doi:10.5281/zenodo.23243932)
+Data files are not in this repository: get them with bench/data/fetch_gbb.py, which checks these md5:
+ceea8ca17ba2d61b0760e0ad3e6e2907 solubility.csv
+cd13bff27b5c8fab413de8b558383cdc y_h2o.csv
+28afc5806d1afc1614fac5412122a281 rho.csv
+786f1243674f527c658ea3bfabb0c8b2 phi_osm.csv
+77624ef4280c52708d502d642e309f0d psat_ratio.csv
+e091e392d23200ad27c46b881575c52b dh_sol.csv
+8fa2611bfc0a6b71919237c7219781ec eps_r.csv
+a994890db862179fc75910342a57de7a ternary.csv

@@ -1,0 +1,288 @@
+{
+ "meta": {
+  "model_key": "sw92",
+  "entrant": "sw_original",
+  "fit_file": "final_results/FINAL_v12/refit_sw_original_G2_warm.json",
+  "n_params": 27,
+  "n_moved": 27,
+  "n_at_bound": 0,
+  "n_rows_fit": 2753,
+  "nfev": 124,
+  "objective_published": 28.11004152988522,
+  "objective_refit": 23.970808453727425,
+  "start": "warm",
+  "published_column": "published values"
+ },
+ "parameters": [
+  {
+   "name": "sw_co2_a1",
+   "unit_code": "",
+   "note": "SW 1992 eq. (14) CO2 aqueous kij",
+   "published": -0.31092,
+   "refit": -0.31013789986664475,
+   "lo": -0.9327599999999999,
+   "hi": 0.31092,
+   "at_bound": false
+  },
+  {
+   "name": "sw_co2_s1",
+   "unit_code": "",
+   "note": "SW 1992 eq. (14) CO2 aqueous kij",
+   "published": 0.15587,
+   "refit": 0.15905848816147228,
+   "lo": -0.15587,
+   "hi": 0.46761,
+   "at_bound": false
+  },
+  {
+   "name": "sw_co2_e1",
+   "unit_code": "",
+   "note": "SW 1992 eq. (14) CO2 aqueous kij",
+   "published": 0.7505,
+   "refit": 0.7178264142690287,
+   "lo": 0.05,
+   "hi": 2.2515,
+   "at_bound": false
+  },
+  {
+   "name": "sw_co2_a2",
+   "unit_code": "",
+   "note": "SW 1992 eq. (14) CO2 aqueous kij",
+   "published": 0.2358,
+   "refit": 0.2369809734023351,
+   "lo": -0.2358,
+   "hi": 0.7074,
+   "at_bound": false
+  },
+  {
+   "name": "sw_co2_s2",
+   "unit_code": "",
+   "note": "SW 1992 eq. (14) CO2 aqueous kij",
+   "published": 0.17837,
+   "refit": 0.17615272787579986,
+   "lo": -0.17837,
+   "hi": 0.53511,
+   "at_bound": false
+  },
+  {
+   "name": "sw_co2_e2",
+   "unit_code": "",
+   "note": "SW 1992 eq. (14) CO2 aqueous kij",
+   "published": 0.979,
+   "refit": 0.828593027725621,
+   "lo": 0.05,
+   "hi": 2.937,
+   "at_bound": false
+  },
+  {
+   "name": "sw_co2_a3",
+   "unit_code": "",
+   "note": "SW 1992 eq. (14) CO2 aqueous kij",
+   "published": -21.2566,
+   "refit": -22.54517375064173,
+   "lo": -63.7698,
+   "hi": 21.2566,
+   "at_bound": false
+  },
+  {
+   "name": "sw_co2_b3",
+   "unit_code": "",
+   "note": "SW 1992 eq. (14) CO2 aqueous kij",
+   "published": -6.7222,
+   "refit": -6.560540679906914,
+   "lo": -20.1666,
+   "hi": 6.7222,
+   "at_bound": false
+  },
+  {
+   "name": "sw_hc_alpha0_c",
+   "unit_code": "",
+   "note": "SW 1992 eq. (12) / Table 2 (hydrocarbons)",
+   "published": 4.7863e-13,
+   "refit": 8.90189041696269e-07,
+   "lo": -9.999995213699999e-07,
+   "hi": 1.00000047863e-06,
+   "at_bound": false
+  },
+  {
+   "name": "sw_hc_alpha1",
+   "unit_code": "",
+   "note": "SW 1992 eq. (12) / Table 2 (hydrocarbons)",
+   "published": 0.01438,
+   "refit": 0.012984476475050407,
+   "lo": -0.01438,
+   "hi": 0.04314,
+   "at_bound": false
+  },
+  {
+   "name": "sw_hc_alpha2",
+   "unit_code": "",
+   "note": "SW 1992 eq. (12) / Table 2 (hydrocarbons)",
+   "published": 0.0021547,
+   "refit": 0.003063798988143067,
+   "lo": -0.0021547,
+   "hi": 0.0064640999999999995,
+   "at_bound": false
+  },
+  {
+   "name": "sw_hc_A0_c0",
+   "unit_code": "",
+   "note": "SW 1992 eq. (11) A0(omega)",
+   "published": 1.112,
+   "refit": 1.113190038801675,
+   "lo": -1.112,
+   "hi": 3.3360000000000003,
+   "at_bound": false
+  },
+  {
+   "name": "sw_hc_A0_c1",
+   "unit_code": "",
+   "note": "SW 1992 eq. (11) A0(omega)",
+   "published": -1.7369,
+   "refit": -1.7531117934751492,
+   "lo": -5.2107,
+   "hi": 1.7369,
+   "at_bound": false
+  },
+  {
+   "name": "sw_hc_A1_c0",
+   "unit_code": "",
+   "note": "SW 1992 eq. (11) A1(omega)",
+   "published": 1.1001,
+   "refit": 1.1207784927792466,
+   "lo": -1.1001,
+   "hi": 3.3003,
+   "at_bound": false
+  },
+  {
+   "name": "sw_hc_A1_c1",
+   "unit_code": "",
+   "note": "SW 1992 eq. (11) A1(omega)",
+   "published": 0.836,
+   "refit": 0.8398096529285951,
+   "lo": -0.836,
+   "hi": 2.508,
+   "at_bound": false
+  },
+  {
+   "name": "sw_hc_A2_c0",
+   "unit_code": "",
+   "note": "SW 1992 eq. (11) A2(omega)",
+   "published": -0.15742,
+   "refit": -0.16069562985331576,
+   "lo": -0.47226,
+   "hi": 0.15742,
+   "at_bound": false
+  },
+  {
+   "name": "sw_hc_A2_c1",
+   "unit_code": "",
+   "note": "SW 1992 eq. (11) A2(omega)",
+   "published": -1.0988,
+   "refit": -1.1074855929817558,
+   "lo": -3.2964,
+   "hi": 1.0988,
+   "at_bound": false
+  },
+  {
+   "name": "sw_n2_a1",
+   "unit_code": "",
+   "note": "SW 1992 eq. (13) N2 aqueous kij",
+   "published": -1.70235,
+   "refit": -1.7204140884491252,
+   "lo": -5.10705,
+   "hi": 1.70235,
+   "at_bound": false
+  },
+  {
+   "name": "sw_n2_s1",
+   "unit_code": "",
+   "note": "SW 1992 eq. (13) N2 aqueous kij (printed-defect correction 0.025587)",
+   "published": 0.025587,
+   "refit": 0.027600338700017192,
+   "lo": -0.025587,
+   "hi": 0.076761,
+   "at_bound": false
+  },
+  {
+   "name": "sw_n2_a2",
+   "unit_code": "",
+   "note": "SW 1992 eq. (13) N2 aqueous kij",
+   "published": 0.44338,
+   "refit": 0.4516265276789021,
+   "lo": -0.44338,
+   "hi": 1.33014,
+   "at_bound": false
+  },
+  {
+   "name": "sw_n2_s2",
+   "unit_code": "",
+   "note": "SW 1992 eq. (13) N2 aqueous kij",
+   "published": 0.08126,
+   "refit": 0.07771770918464666,
+   "lo": -0.08126,
+   "hi": 0.24378,
+   "at_bound": false
+  },
+  {
+   "name": "sw_n2_e",
+   "unit_code": "",
+   "note": "SW 1992 eq. (13) N2 aqueous kij",
+   "published": 0.75,
+   "refit": 0.7725624140159375,
+   "lo": 0.05,
+   "hi": 2.25,
+   "at_bound": false
+  },
+  {
+   "name": "kna_co2",
+   "unit_code": "",
+   "note": "SW 1992 Table 5 gas-rich-phase kij (co2)",
+   "published": 0.1896,
+   "refit": 0.1930213419061479,
+   "lo": -0.2,
+   "hi": 0.8,
+   "at_bound": false
+  },
+  {
+   "name": "kna_ch4",
+   "unit_code": "",
+   "note": "SW 1992 Table 5 gas-rich-phase kij (ch4)",
+   "published": 0.485,
+   "refit": 0.4901475356084299,
+   "lo": -0.2,
+   "hi": 0.8,
+   "at_bound": false
+  },
+  {
+   "name": "kna_c2h6",
+   "unit_code": "",
+   "note": "SW 1992 Table 5 gas-rich-phase kij (c2h6)",
+   "published": 0.492,
+   "refit": 0.5144018176404357,
+   "lo": -0.2,
+   "hi": 0.8,
+   "at_bound": false
+  },
+  {
+   "name": "kna_c3h8",
+   "unit_code": "",
+   "note": "SW 1992 Table 5 gas-rich-phase kij (c3h8)",
+   "published": 0.5525,
+   "refit": 0.557801770561656,
+   "lo": -0.2,
+   "hi": 0.8,
+   "at_bound": false
+  },
+  {
+   "name": "kna_n2",
+   "unit_code": "",
+   "note": "SW 1992 Table 5 gas-rich-phase kij (n2)",
+   "published": 0.4778,
+   "refit": 0.4540721421756246,
+   "lo": -0.2,
+   "hi": 0.8,
+   "at_bound": false
+  }
+ ]
+}

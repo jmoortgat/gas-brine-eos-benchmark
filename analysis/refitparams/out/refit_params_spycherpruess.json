@@ -1,0 +1,78 @@
+{
+ "meta": {
+  "model_key": "spycherpruess",
+  "entrant": "spycher_pruess",
+  "fit_file": "final_results/FINAL_v12/refit_spycher_pruess_G2_pub.json",
+  "n_params": 6,
+  "n_moved": 6,
+  "n_at_bound": 0,
+  "n_rows_fit": 1792,
+  "nfev": 39,
+  "objective_published": 15.767394118624289,
+  "objective_refit": 15.641193995783595,
+  "start": "published",
+  "published_column": "published values"
+ },
+ "parameters": [
+  {
+   "name": "lam_c1",
+   "unit_code": "",
+   "note": "lam salting-out coefficient",
+   "published": 0.0002217,
+   "refit": 0.00022965888519538554,
+   "lo": -0.0002217,
+   "hi": 0.0006651,
+   "at_bound": false
+  },
+  {
+   "name": "lam_c2",
+   "unit_code": "",
+   "note": "lam salting-out coefficient",
+   "published": 1.074,
+   "refit": 0.6138305261771348,
+   "lo": -1.074,
+   "hi": 3.2220000000000004,
+   "at_bound": false
+  },
+  {
+   "name": "lam_c3",
+   "unit_code": "",
+   "note": "lam salting-out coefficient",
+   "published": 2648.0,
+   "refit": 2236.3381265862254,
+   "lo": -2648.0,
+   "hi": 7944.0,
+   "at_bound": false
+  },
+  {
+   "name": "xi_c1",
+   "unit_code": "",
+   "note": "xi salting-out coefficient",
+   "published": 1.3e-05,
+   "refit": 1.5352131212430954e-05,
+   "lo": -1.3e-05,
+   "hi": 3.9e-05,
+   "at_bound": false
+  },
+  {
+   "name": "xi_c2",
+   "unit_code": "",
+   "note": "xi salting-out coefficient",
+   "published": -20.12,
+   "refit": -19.586248828927623,
+   "lo": -60.36,
+   "hi": 20.12,
+   "at_bound": false
+  },
+  {
+   "name": "xi_c3",
+   "unit_code": "",
+   "note": "xi salting-out coefficient",
+   "published": 5259.0,
+   "refit": 5083.306997451207,
+   "lo": -5259.0,
+   "hi": 15777.0,
+   "at_bound": false
+  }
+ ]
+}

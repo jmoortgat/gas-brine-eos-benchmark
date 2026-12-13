@@ -1,0 +1,21 @@
+run=final
+gbb_tag=a2ed9a7
+gbb_sha=a2ed9a7bb1ba5dd9f3dd2366c93d845de5c38c03
+gbb_version=v1.2.0
+gbb_doi=10.5281/zenodo.23243932
+kernel_lib_md5=20393c5037b6376fa9c1fa67c4f986d3
+plus_lib_md5=ea313ba8cc964aab369d67fe9ca3044d
+plus_pr_lib_md5=1eb122bd7549e8246c4465b7709ffa4f
+compiler="GNU Fortran (GCC) 14.3.0"
+staged_utc=2026-10-04T22:51:13Z
+
+# Library md5s: the Linux builds (libecpa.so, libecpa_plus.so, libecpa_plus_pr.so) of the
+# ms-eCPA kernel used for the final run.  The kernel code is released in CPA_and_eCPA_flash;
+# this repository pins commit 64453ec4e4ec7001618995a127615fbfac085acf of it.
+# 2026-10-05: spycher_pruess added (GasBrineBench a2ed9a7, start from the published parameters)
+# 2026-10-06: ms-eCPA (ecpa_paperII_f2) refits and folds rerun with the CH4 T/P bounds dropped
+# 2026-10-07: e_pr_cpa_nb refits, folds and scores rerun with the 3.5 mol/kg guard on the
+#             published parameters only and the re-fit screened at its start point
+# Duan (later): refits, folds and scores rerun after the 2026-10-22 correction of the Duan-Mao CH4
+#             code (eq. 5 of Duan and Mao, 2006: x_H2O = 1 - 2 x_NaCl, x_NaCl per ion).
+#             These are the Duan files of this folder and the values of the published tables.

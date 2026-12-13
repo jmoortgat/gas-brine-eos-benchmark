@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "model_key": "swc19",
+  "entrant": "sw_msw",
+  "fit_file": "final_results/FINAL_v12/refit_sw_msw_G2_warm.json",
+  "n_params": 8,
+  "n_moved": 8,
+  "n_at_bound": 0,
+  "n_rows_fit": 1444,
+  "nfev": 37,
+  "objective_published": 30.849866200855196,
+  "objective_refit": 30.406391211132195,
+  "start": "warm",
+  "published_column": "published values"
+ },
+ "parameters": [
+  {
+   "name": "msw_a",
+   "unit_code": "",
+   "note": "Chabab 2019 eq. 6 / Table 3 coefficient",
+   "published": 0.43575155,
+   "refit": 0.43896838127291693,
+   "lo": -0.43575155,
+   "hi": 1.30725465,
+   "at_bound": false
+  },
+  {
+   "name": "msw_b",
+   "unit_code": "",
+   "note": "Chabab 2019 eq. 6 / Table 3 coefficient",
+   "published": -0.05766906744,
+   "refit": -0.058018009098504325,
+   "lo": -0.17300720232,
+   "hi": 0.05766906744,
+   "at_bound": false
+  },
+  {
+   "name": "msw_c",
+   "unit_code": "",
+   "note": "Chabab 2019 eq. 6 / Table 3 coefficient",
+   "published": 0.00826464849,
+   "refit": 0.008956116391292816,
+   "lo": -0.00826464849,
+   "hi": 0.024793945470000002,
+   "at_bound": false
+  },
+  {
+   "name": "msw_d",
+   "unit_code": "",
+   "note": "Chabab 2019 eq. 6 / Table 3 coefficient",
+   "published": 0.00129539193,
+   "refit": 0.0012396022680490233,
+   "lo": -0.00129539193,
+   "hi": 0.0038861757900000003,
+   "at_bound": false
+  },
+  {
+   "name": "msw_e",
+   "unit_code": "",
+   "note": "Chabab 2019 eq. 6 / Table 3 coefficient",
+   "published": -0.0016698848,
+   "refit": -0.0016773353373021795,
+   "lo": -0.0050096544,
+   "hi": 0.0016698848,
+   "at_bound": false
+  },
+  {
+   "name": "msw_f",
+   "unit_code": "",
+   "note": "Chabab 2019 eq. 6 / Table 3 coefficient",
+   "published": -0.47866096,
+   "refit": -0.4816819454558616,
+   "lo": -1.43598288,
+   "hi": 0.47866096,
+   "at_bound": false
+  },
+  {
+   "name": "msw_kna_slope",
+   "unit_code": "",
+   "note": "Chabab 2019 eq. 5 kij_NA(T) slope",
+   "published": 0.00068208385571,
+   "refit": 0.0006820381176399896,
+   "lo": -0.00068208385571,
+   "hi": 0.00204625156713,
+   "at_bound": false
+  },
+  {
+   "name": "msw_kna_intercept",
+   "unit_code": "",
+   "note": "Chabab 2019 eq. 5 kij_NA(T) intercept",
+   "published": -0.02066623464504,
+   "refit": -0.020491453540469988,
+   "lo": -0.06199870393512,
+   "hi": 0.02066623464504,
+   "at_bound": false
+  }
+ ]
+}
