@@ -12,6 +12,12 @@ cross-validation code, the per-data-point results of the final run, the scripts 
 write the tables and figures of the paper and its Supporting Information (SI), and an
 executable notebook with the full text of the paper.
 
+| notebook | content | |
+|---|---|---|
+| [`paperV_eight_model_benchmark.ipynb`](notebooks/paperV_eight_model_benchmark.ipynb) | the paper with its SI, executable: every computed figure and table is drawn from the stored results | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jmoortgat/gas-brine-eos-benchmark/blob/main/notebooks/paperV_eight_model_benchmark.ipynb) |
+
+The notebook, with the outputs of its last run, and this page are also on the website [jmoortgat.github.io/gas-brine-eos-benchmark](https://jmoortgat.github.io/gas-brine-eos-benchmark/).
+
 ## Contents
 
 | path | content |
@@ -144,8 +150,13 @@ PYTHONPATH=. ../.venv/bin/python bench/cv_paired.py
 
 ## Notebook
 
-`notebooks/paperV_eight_model_benchmark.ipynb` contains the text of the paper and its SI
-with code cells that draw every computed figure and table from the stored results. The
+[`notebooks/paperV_eight_model_benchmark.ipynb`](notebooks/paperV_eight_model_benchmark.ipynb) contains the text of the paper and
+its SI with code cells that draw every computed figure and table from the stored results.
+It runs locally or on Google Colab
+([![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jmoortgat/gas-brine-eos-benchmark/blob/main/notebooks/paperV_eight_model_benchmark.ipynb)),
+where its setup cell clones this repository and the ms-eCPA kernel at the commit above
+(without compiling it). On both, the setup cell downloads the data with `fetch_gbb.py`
+if they are not there yet. The
 environment variable `BENCH_PYTHON` names the interpreter that runs the figure and table
 scripts (default: the notebook kernel). To execute it without opening Jupyter:
 

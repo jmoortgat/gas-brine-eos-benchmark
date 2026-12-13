@@ -65,6 +65,11 @@
 !/notebooks/*.ipynb
 !/notebooks/nbtools.py
 
+# website (Quarto; the build output site/_build/ stays untracked)
+!/site/build_site.py
+!/site/styles.css
+!/.github/workflows/site.yml
+
 # never, even if matched above
 __pycache__/
 *.pyc
