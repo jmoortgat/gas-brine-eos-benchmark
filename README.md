@@ -4,7 +4,7 @@ Code and results of the benchmark of eight thermodynamic models for gas–brine 
 equilibria:
 
 > J. Moortgat. A comprehensive benchmark of eight thermodynamic models for gas–brine
-> phase equilibria. *Fuel* (2026), article 142685.
+> phase equilibria. *Fuel* **2027**, 433, 142685.
 > [doi:10.1016/j.fuel.2026.142685](https://doi.org/10.1016/j.fuel.2026.142685)
 
 The repository contains the implementations of the models, the scoring, re-fitting and
@@ -12,11 +12,15 @@ cross-validation code, the per-data-point results of the final run, the scripts 
 write the tables and figures of the paper and its Supporting Information (SI), and an
 executable notebook with the full text of the paper.
 
-| notebook | content | |
+| notebook | content | open |
 |---|---|---|
-| [`paperV_eight_model_benchmark.ipynb`](notebooks/paperV_eight_model_benchmark.ipynb) | the paper with its SI, executable: every computed figure and table is drawn from the stored results | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jmoortgat/gas-brine-eos-benchmark/blob/main/notebooks/paperV_eight_model_benchmark.ipynb) |
+| [`paperV_eight_model_benchmark.ipynb`](notebooks/paperV_eight_model_benchmark.ipynb) | the paper with its SI, executable: every computed figure and table is drawn from the stored results | [![Rendered](https://img.shields.io/badge/Rendered-page-0A7D5C)](https://jmoortgat.github.io/gas-brine-eos-benchmark/notebooks/paperV_eight_model_benchmark.html) [![View on GitHub](https://img.shields.io/badge/View_on-GitHub-181717?logo=github)](https://github.com/jmoortgat/gas-brine-eos-benchmark/blob/main/notebooks/paperV_eight_model_benchmark.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jmoortgat/gas-brine-eos-benchmark/blob/main/notebooks/paperV_eight_model_benchmark.ipynb) [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jmoortgat/gas-brine-eos-benchmark/main?labpath=notebooks/paperV_eight_model_benchmark.ipynb) [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/jmoortgat/gas-brine-eos-benchmark/blob/main/notebooks/paperV_eight_model_benchmark.ipynb) [![Open in Codespaces](https://img.shields.io/badge/Open_in-Codespaces-24292e?logo=github)](https://github.com/codespaces/new?repo=jmoortgat/gas-brine-eos-benchmark&ref=main&devcontainer_path=.devcontainer/devcontainer.json) |
 
 The notebook, with the outputs of its last run, and this page are also on the website [jmoortgat.github.io/gas-brine-eos-benchmark](https://jmoortgat.github.io/gas-brine-eos-benchmark/).
+
+The paper is one of a series on gas–brine phase equilibria; the others, and the ms-eCPA
+models scored here, are in [CPA_and_eCPA_flash](https://github.com/jmoortgat/CPA_and_eCPA_flash)
+([website](https://jmoortgat.github.io/CPA_and_eCPA_flash/)).
 
 ## Contents
 
@@ -152,11 +156,15 @@ PYTHONPATH=. ../.venv/bin/python bench/cv_paired.py
 
 [`notebooks/paperV_eight_model_benchmark.ipynb`](notebooks/paperV_eight_model_benchmark.ipynb) contains the text of the paper and
 its SI with code cells that draw every computed figure and table from the stored results.
-It runs locally or on Google Colab
-([![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jmoortgat/gas-brine-eos-benchmark/blob/main/notebooks/paperV_eight_model_benchmark.ipynb)),
-where its setup cell clones this repository and the ms-eCPA kernel at the commit above
-(without compiling it). On both, the setup cell downloads the data with `fetch_gbb.py`
-if they are not there yet. The
+It runs locally, or on Colab, Kaggle, Binder or GitHub Codespaces (buttons above). Where
+this repository or the ms-eCPA kernel is missing, the setup cell clones the repository
+and fetches the kernel at the commit above, beside it (without compiling it); it also
+downloads the data with `fetch_gbb.py` if they are not there yet.
+Colab and Kaggle need a Google or Kaggle account (on Kaggle, turn on internet access for
+the notebook; this requires a verified phone number). Binder needs no account, but the
+first start builds the environment (`binder/environment.yml`) and takes several minutes.
+Codespaces needs a GitHub account and uses its free monthly hours
+(`.devcontainer/devcontainer.json`). The
 environment variable `BENCH_PYTHON` names the interpreter that runs the figure and table
 scripts (default: the notebook kernel). To execute it without opening Jupyter:
 

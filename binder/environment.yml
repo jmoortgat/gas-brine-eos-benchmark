@@ -1,0 +1,20 @@
+# Environment for Binder: the packages of requirements.txt (main interpreter), plus CoolProp
+# for the ms-eCPA kernel and git, which the notebook's setup cell uses to fetch the kernel
+# (CPA_and_eCPA_flash at the commit the paper used) and the GasBrineBench data.
+name: bench
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=1.24,<2
+  - scipy>=1.10
+  - pandas>=2.0
+  - pyarrow>=14
+  - matplotlib>=3.7
+  - numba>=0.59
+  - pillow
+  - pytest>=7
+  - jupyterlab
+  - ipykernel
+  - coolprop
+  - git

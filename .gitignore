@@ -70,6 +70,10 @@
 !/site/styles.css
 !/.github/workflows/site.yml
 
+# environments for Binder and GitHub Codespaces (the launch buttons in the README)
+!/binder/environment.yml
+!/.devcontainer/devcontainer.json
+
 # never, even if matched above
 __pycache__/
 *.pyc

@@ -78,8 +78,8 @@ def relink(text: str, source: str) -> str:
 
 def md_page(source: str) -> tuple[str, str]:
     text = (REPO / source).read_text()
-    # the home page does not link to the site itself
-    text = "\n".join(l for l in text.splitlines() if SITE_URL not in l
+    # the home page does not link to the site itself (links to pages of the site stay)
+    text = "\n".join(l for l in text.splitlines() if f"]({SITE_URL})" not in l
                      and "jmoortgat.github.io/gas-brine-eos-benchmark]" not in l) + "\n"
     m = H1.search(text)
     title = m.group(1).strip() if m else Path(source).stem
